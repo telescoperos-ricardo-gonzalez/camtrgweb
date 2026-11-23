@@ -1,0 +1,9 @@
+{{- /* Page title band, with optional background image from front matter "image" (path under assets/). */ -}}
+{{- $bg := "" }}
+{{- with .Params.image }}{{ with resources.Get . }}{{ $bg = (.Fill "1600x500 Center webp q75").RelPermalink }}{{ end }}{{ end }}
+<section class="page-hero{{ if $bg }} has-image{{ end }}"{{ with $bg }} style="--hero-image: url('{{ . }}')"{{ end }}>
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{- with .Description }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>

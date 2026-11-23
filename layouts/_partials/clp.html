@@ -1,0 +1,2 @@
+{{- /* Formats an integer as Chilean pesos: 65000 → $65.000 */ -}}
+{{- printf "$%s" (lang.FormatNumberCustom 0 . "- , .") -}}

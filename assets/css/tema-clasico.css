@@ -1,0 +1,157 @@
+/* ─────────────────────────────────────────────────────────────
+   Tema "Clásico": the identity of the original Wix site, cleaned up.
+   Yellow panel, turquoise menu with lime active item, purple section
+   labels, orange headings in Fredericka the Great, peach callouts.
+   See docs/04-visual-identity.md. Every rule is scoped to
+   html[data-tema="clasico"], so it only applies when that theme is active.
+   ───────────────────────────────────────────────────────────── */
+html[data-tema="clasico"] {
+  --bg: #f2cd00;          /* signature mustard yellow */
+  --bg-2: #ffffff;
+  --surface: #fff8dc;
+  --border: #d9b600;
+  --text: #2a2320;
+  --muted: #5c5146;
+  --accent: #915d8a;      /* purple */
+  --accent-2: #f76700;    /* orange */
+  --green: #a9b709;       /* lime/olive */
+  --turquoise: #37dddd;
+  --turquoise-dark: #1a7373;
+  --peach: #fcdcc4;
+  --title: #3b1d47;       /* dark purple header title */
+  --font: Tahoma, Verdana, "Segoe UI", sans-serif;
+  --font-display: "Fredericka the Great", Georgia, serif;
+  --font-thin: "Jura", "Segoe UI", sans-serif;
+}
+
+html[data-tema="clasico"] body { background: var(--bg); color: var(--text); }
+html[data-tema="clasico"] a { color: var(--turquoise-dark); }
+html[data-tema="clasico"] a:hover { color: var(--accent-2); }
+html[data-tema="clasico"] h1,
+html[data-tema="clasico"] h2,
+html[data-tema="clasico"] h3,
+html[data-tema="clasico"] h4 { color: var(--text); }
+
+/* Section titles: purple label boxes like "BIENVENIDOS" */
+html[data-tema="clasico"] .prose > h2,
+html[data-tema="clasico"] .organizers > h2 {
+  display: inline-block; background: var(--accent); color: #fff;
+  font-family: var(--font-thin); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  font-size: 1.15rem; padding: .45rem 1.1rem; border-radius: 4px; margin-top: 2.4rem;
+}
+html[data-tema="clasico"] h3 { color: var(--accent-2); }
+
+/* ── Header: white, title in dark purple, turquoise menu bar ── */
+html[data-tema="clasico"] .site-header {
+  background: #fff; backdrop-filter: none; border-bottom: 0;
+  box-shadow: 0 2px 0 var(--turquoise);
+}
+html[data-tema="clasico"] .brand { color: var(--title); }
+html[data-tema="clasico"] .brand strong { font-size: 1.1rem; }
+html[data-tema="clasico"] .brand small { color: var(--muted); }
+html[data-tema="clasico"] .site-nav a { color: #10302f; font-weight: 700; }
+html[data-tema="clasico"] .site-nav a:hover { background: #c9f8f8; }
+html[data-tema="clasico"] .site-nav a[aria-current="page"] { background: var(--green); color: #fff; }
+@media (min-width: 1241px) {
+  html[data-tema="clasico"] .site-nav { background: var(--turquoise); border-radius: 6px; padding: 4px; }
+}
+@media (max-width: 1240px) {
+  html[data-tema="clasico"] .nav-button span,
+  html[data-tema="clasico"] .nav-button span::before,
+  html[data-tema="clasico"] .nav-button span::after { background: var(--title); }
+  html[data-tema="clasico"] .site-nav { background: var(--turquoise); border-bottom: 0; }
+}
+
+/* ── Buttons ── */
+html[data-tema="clasico"] .btn-primary { background: var(--accent-2); color: #fff; }
+html[data-tema="clasico"] .btn-primary:hover { background: #ff8a33; color: #fff; }
+html[data-tema="clasico"] .btn-secondary { background: var(--accent); color: #fff; }
+html[data-tema="clasico"] .btn-secondary:hover { background: #7a4a73; color: #fff; }
+html[data-tema="clasico"] .btn-ghost { border-color: #fff; color: #fff; background: rgba(0,0,0,.15); }
+html[data-tema="clasico"] .btn-ghost:hover { background: #fff; color: var(--title); }
+html[data-tema="clasico"] .prose .btn-ghost,
+html[data-tema="clasico"] .mapa-link .btn-ghost { border-color: var(--turquoise-dark); color: var(--turquoise-dark); background: #fff; }
+html[data-tema="clasico"] .prose .btn-ghost:hover,
+html[data-tema="clasico"] .mapa-link .btn-ghost:hover { background: var(--turquoise-dark); color: #fff; }
+html[data-tema="clasico"] .btn-disabled { background: #e6ecfa; color: #3b6fd8; border-color: #e6ecfa; }
+
+/* ── Home hero: photo fading into the yellow panel ── */
+html[data-tema="clasico"] .hero::after {
+  background: linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.45) 55%, rgba(0,0,0,.65) 100%);
+}
+html[data-tema="clasico"] .hero h1 { font-family: var(--font-display); font-weight: 400; color: #fff; }
+html[data-tema="clasico"] .hero .eyebrow { color: var(--turquoise); }
+html[data-tema="clasico"] .hero-date { color: #fff; }
+html[data-tema="clasico"] .hero-place { color: #f1f1f1; }
+html[data-tema="clasico"] .home-grid { padding-top: 2rem; }
+html[data-tema="clasico"] .afiche { box-shadow: 0 0 0 6px #fff, 0 10px 30px rgba(0,0,0,.25); }
+
+/* ── Page titles: orange display font, centered on the yellow panel ── */
+html[data-tema="clasico"] .page-hero { background: transparent; border-bottom: 0; text-align: center; padding: 2.5rem 0 1rem; }
+html[data-tema="clasico"] .page-hero h1 {
+  font-family: var(--font-display); font-weight: 400; color: var(--accent-2);
+  text-transform: uppercase; letter-spacing: .04em;
+}
+html[data-tema="clasico"] .page-hero p { color: var(--muted); margin-left: auto; margin-right: auto; }
+html[data-tema="clasico"] .page-hero.has-image {
+  background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.6)), var(--hero-image) center / cover no-repeat;
+  padding: 5rem 0 2.5rem;
+}
+html[data-tema="clasico"] .page-hero.has-image h1 { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+html[data-tema="clasico"] .page-hero.has-image p { color: #fff; }
+
+/* ── Content panel ── */
+html[data-tema="clasico"] main > .wrap > .prose,
+html[data-tema="clasico"] .home-grid .prose { max-width: 80ch; }
+
+/* Callouts: peach speech-bubble style */
+html[data-tema="clasico"] .aviso {
+  background: var(--peach); border-left: 0; border-radius: 24px; position: relative;
+  padding: 1.1rem 1.4rem;
+}
+html[data-tema="clasico"] .estado { background: #fff; border-color: #fff; border-radius: 24px; }
+html[data-tema="clasico"] .estado.abierta { box-shadow: 0 0 0 3px var(--green); }
+
+/* Cards on home */
+html[data-tema="clasico"] .card { background: #fff; border: 0; border-top: 6px solid var(--turquoise); }
+html[data-tema="clasico"] .cards .card:nth-child(2) { border-top-color: var(--accent); }
+html[data-tema="clasico"] .cards .card:nth-child(3) { border-top-color: var(--accent-2); }
+html[data-tema="clasico"] .cards .card:nth-child(4) { border-top-color: var(--green); }
+html[data-tema="clasico"] .card h3 { color: var(--title); }
+html[data-tema="clasico"] .card p { color: var(--muted); }
+
+/* ── Fees: colored blocks like the original (purple, olive, peach, turquoise) ── */
+html[data-tema="clasico"] .arancel { border: 0; border-radius: 6px; color: #fff; }
+html[data-tema="clasico"] .arancel:nth-child(1) { background: var(--accent); }
+html[data-tema="clasico"] .arancel:nth-child(2) { background: var(--green); }
+html[data-tema="clasico"] .arancel:nth-child(3) { background: var(--turquoise-dark); }
+html[data-tema="clasico"] .arancel:nth-child(4) { background: #c4572a; }
+html[data-tema="clasico"] .arancel h3 { color: #fff; font-family: var(--font-thin); font-weight: 700; font-size: 1.35rem; }
+html[data-tema="clasico"] .arancel-nombre { color: rgba(255,255,255,.85); }
+html[data-tema="clasico"] .arancel-valor { color: #fff; font-family: var(--font-thin); }
+html[data-tema="clasico"] .arancel-nota { color: rgba(255,255,255,.85); }
+
+html[data-tema="clasico"] .banco { background: #fff; border-color: #fff; }
+
+/* Menu & program */
+html[data-tema="clasico"] .menu-dia { background: #fff; border: 0; border-top: 6px solid var(--accent); }
+html[data-tema="clasico"] .menu-dia h3 { color: var(--accent); }
+html[data-tema="clasico"] .menu-dia ul { color: var(--text); }
+html[data-tema="clasico"] table { background: #fff; border-radius: 6px; overflow: hidden; }
+html[data-tema="clasico"] th { background: var(--turquoise); color: #10302f; }
+html[data-tema="clasico"] th, html[data-tema="clasico"] td { border-bottom-color: #eee3b0; }
+html[data-tema="clasico"] td.hora { color: var(--muted); }
+html[data-tema="clasico"] tr.tipo-observacion td:first-child { box-shadow: inset 4px 0 0 var(--accent); }
+html[data-tema="clasico"] tr.tipo-comida td:first-child { box-shadow: inset 4px 0 0 var(--accent-2); }
+html[data-tema="clasico"] tr.tipo-charla td:first-child,
+html[data-tema="clasico"] tr.tipo-taller td:first-child { box-shadow: inset 4px 0 0 var(--green); }
+
+/* Logos, gallery, contact */
+html[data-tema="clasico"] .apoyos li { background: #fff; border: 0; }
+html[data-tema="clasico"] .contacto-card { background: #fff; border: 0; border-top: 6px solid var(--turquoise); }
+html[data-tema="clasico"] .album-count { background: var(--accent); }
+
+/* ── Footer: dark turquoise ── */
+html[data-tema="clasico"] .site-footer { background: var(--turquoise-dark); color: #d9f5f5; border-top: 0; }
+html[data-tema="clasico"] .site-footer strong { color: #fff; }
+html[data-tema="clasico"] .site-footer a { color: #fff; }

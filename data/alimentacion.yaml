@@ -1,0 +1,21 @@
+# Menú por día y comida.
+- dia: Viernes 20 de marzo
+  comidas:
+    - nombre: Almuerzo
+      items: [Entrada, Fondo, Postre, Bebida, Pan]
+    - nombre: Cena
+      items: [Fondo, "Té, café, hierbas o bebida", Postre]
+- dia: Sábado 21 de marzo
+  comidas:
+    - nombre: Desayuno
+      items: ["Té, café o hierbas", Sándwich, Jugo, Yogurt y cereal]
+    - nombre: Almuerzo
+      items: [Entrada, Fondo, Postre, Bebida, Pan]
+    - nombre: Cena
+      items: [Fondo, "Té, café, leche, hierbas o bebida", Masa dulce (torta o queque)]
+- dia: Domingo 22 de marzo
+  comidas:
+    - nombre: Desayuno
+      items: ["Té, café, leche o hierbas", Sándwich, Jugo, Compota de fruta de la estación]
+    - nombre: Almuerzo
+      items: [Entrada, Fondo, Postre, Bebida, Pan]

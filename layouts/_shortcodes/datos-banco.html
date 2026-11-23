@@ -1,0 +1,10 @@
+{{- $b := site.Data.edicion.banco -}}
+<dl class="banco">
+  <dt>Banco</dt><dd>{{ $b.banco }}</dd>
+  <dt>Tipo de cuenta</dt><dd>{{ $b.tipo }}</dd>
+  <dt>Número</dt><dd>{{ $b.numero }}</dd>
+  <dt>Titular</dt><dd>{{ $b.titular }}</dd>
+  <dt>RUT</dt><dd>{{ $b.rut }}</dd>
+  <dt>Correo</dt><dd><a href="mailto:{{ $b.email }}">{{ $b.email }}</a></dd>
+</dl>
+<p>En el comentario de la transferencia indica: <em>{{ $b.glosa }}</em>.</p>

@@ -1,0 +1,23 @@
+{{- $ed := site.Data.edicion }}
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p><strong>{{ $ed.nombre }}</strong><br>{{ $ed.fechas.texto }}<br>{{ $ed.lugar.nombre }}, {{ $ed.lugar.direccion }}</p>
+    </div>
+    <div>
+      <p><a href="mailto:{{ $ed.contacto.email_general }}">{{ $ed.contacto.email_general }}</a><br>
+      <a href="tel:{{ $ed.contacto.telefono_link }}">{{ $ed.contacto.telefono }}</a></p>
+    </div>
+    <div class="footer-logos">
+      {{- range $ed.organizadores }}
+      {{- with resources.Get .logo }}
+      {{- $l := .Resize "x96 webp" }}
+      <img src="{{ $l.RelPermalink }}" alt="" height="48" loading="lazy">
+      {{- end }}
+      {{- end }}
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <small>Agrupación Telescoperos Ricardo González · desde 2003</small>
+  </div>
+</footer>

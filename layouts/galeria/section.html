@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<div class="wrap">
+  <div class="prose">{{ .Content }}</div>
+  <div class="album-list">
+    {{- range .Pages.ByDate.Reverse }}
+    {{- $cover := index (.Resources.ByType "image") 0 }}
+    <a class="album" href="{{ .RelPermalink }}">
+      {{- with $cover }}{{ $c := .Fill "600x400 Center webp q75" }}<img src="{{ $c.RelPermalink }}" width="600" height="400" alt="" loading="lazy">{{ end }}
+      <span class="album-title">{{ .Title }}</span>
+      <span class="album-count">{{ len (.Resources.ByType "image") }} fotos</span>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{ end }}

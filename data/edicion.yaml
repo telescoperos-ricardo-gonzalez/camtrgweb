@@ -1,0 +1,101 @@
+# ─────────────────────────────────────────────────────────────
+#  Datos de la edición actual del campamento.
+#  Para una nueva edición, normalmente basta con editar ESTE archivo,
+#  programa.yaml y alimentacion.yaml.
+# ─────────────────────────────────────────────────────────────
+
+numero: XII
+anio: 2026
+nombre_corto: CAM TRG 2026
+nombre: XII Campamento Científico Astronómico TRG
+
+fechas:
+  inicio: 2026-03-20
+  fin: 2026-03-22
+  texto: Viernes 20 a domingo 22 de marzo de 2026
+
+lugar:
+  nombre: Complejo Turístico Valle del Sol
+  direccion: Mac Iver s/n, Carén, comuna de Monte Patria, Región de Coquimbo
+  web: http://www.valledelsol.cl
+  mapa: https://www.google.com/maps/search/?api=1&query=Complejo+Tur%C3%ADstico+Valle+del+Sol+Car%C3%A9n
+
+organizadores:
+  - nombre: Agrupación Telescoperos Ricardo González (TRG)
+    logo: images/logo-trg.png
+  - nombre: Complejo Turístico Valle del Sol
+    logo: images/logo-valle-del-sol.jpg
+    web: http://www.valledelsol.cl
+  - nombre: AstroErrantes Rancagua
+    logo: images/logo-astroerrantes.jpg
+
+# Inscripción de participantes
+inscripciones:
+  abiertas: false                # true = muestra botones "Inscríbete"; false = "Inscripciones cerradas"
+  formulario: https://forms.gle/Jq3oV7mA5kUFrs129
+  cupo: 100
+  abono: 10000                   # CLP, reserva el cupo; se descuenta del total
+  fecha_limite_saldo: 15 de marzo de 2026
+
+# Postulación de charlas y talleres
+charlas:
+  abiertas: false
+  formulario: https://forms.gle/Z9sjetJ9sNh8cDaV6
+
+# Lista de inscritos: URL CSV de una pestaña PÚBLICA de la planilla de Google
+# (Archivo → Compartir → Publicar en la web → pestaña "publica" → CSV).
+# Debe contener SOLO columnas públicas (ej: Nombre, Alternativa, Abono, Saldo).
+# Vacío = la página muestra un aviso en vez de la tabla.
+inscritos_csv: ""
+
+contacto:
+  email_general: nelsonveas22@gmail.com
+  email_pagos: astroerrantesrancagua@gmail.com
+  telefono: "+56 9 9544 4565"
+  telefono_link: "+56995444565"
+
+banco:
+  banco: Banco Estado
+  tipo: Cuenta Corriente
+  numero: "90274107609"
+  titular: Astro Errantes Astronomía Educativa Ltda
+  rut: 77.824.436-5
+  email: astroerrantesrancagua@gmail.com
+  glosa: Pago arancel CAM TRG 2026, nombre(s) de los participantes y alternativa elegida
+
+# Aranceles (CLP). cabana: true = requiere reservar cabaña antes por correo/teléfono.
+aranceles:
+  - nombre: Alternativa I
+    modalidad: Camping desde el viernes
+    valor: 65000
+    cabana: false
+    incluye:
+      - Llegada el viernes 20 de marzo
+      - Alimentación desde el almuerzo del viernes hasta el almuerzo del domingo 22 (7 comidas)
+      - Alojamiento y estacionamiento en camping de viernes a domingo
+      - Uso de baños, duchas y electricidad del camping
+      - Participación en todas las actividades del campamento
+  - nombre: Alternativa II
+    modalidad: Camping desde el sábado
+    valor: 46000
+    cabana: false
+    incluye:
+      - Llegada el sábado 21 de marzo
+      - Alimentación desde el desayuno del sábado
+      - Todos los demás beneficios de la Alternativa I
+  - nombre: Alternativa III
+    modalidad: Cabaña desde el viernes
+    valor: 45000
+    cabana: true
+    incluye:
+      - La cabaña se paga aparte, directamente al complejo
+      - Alimentación desde el almuerzo del viernes 20 hasta el almuerzo del domingo 22 (7 comidas)
+      - Participación en todas las actividades del campamento
+  - nombre: Alternativa IV
+    modalidad: Cabaña desde el sábado
+    valor: 33000
+    cabana: true
+    incluye:
+      - La cabaña se paga aparte, directamente al complejo
+      - Alimentación desde el desayuno del sábado 21 hasta el almuerzo del domingo 22
+      - Participación en todas las actividades del campamento

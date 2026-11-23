@@ -1,0 +1,64 @@
+baseURL = "https://www.camtrg.cl/"
+languageCode = "es-cl"
+defaultContentLanguage = "es"
+title = "Campamento Científico Astronómico TRG"
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[params]
+  # Visual theme: "noche" (dark night-sky) or "clasico" (identity of the old Wix site).
+  tema = "noche"
+  # Show the floating theme switcher (for presenting options). Set false once a theme is chosen.
+  # Preview links can force a theme with ?tema=clasico or ?tema=noche.
+  selectorTema = true
+  description = "Campamento Científico Astronómico organizado por la Agrupación Telescoperos Ricardo González (TRG). Charlas, talleres y observación bajo los cielos de la Región de Coquimbo."
+  ogImage = "images/foto-grupal-2026.jpg"
+
+[markup.goldmark.renderer]
+  unsafe = true   # allow small inline HTML in content files
+
+[imaging]
+  quality = 80
+  resampleFilter = "Lanczos"
+
+# Main menu. Order = weight.
+[[menus.main]]
+  name = "Inicio"
+  pageRef = "/"
+  weight = 10
+[[menus.main]]
+  name = "Cómo llegar"
+  pageRef = "/donde-y-como-llegar"
+  weight = 20
+[[menus.main]]
+  name = "Alojamiento"
+  pageRef = "/alojamiento"
+  weight = 30
+[[menus.main]]
+  name = "Alimentación"
+  pageRef = "/alimentacion"
+  weight = 40
+[[menus.main]]
+  name = "Programa"
+  pageRef = "/programa"
+  weight = 50
+[[menus.main]]
+  name = "Inscripción"
+  pageRef = "/inscripcion"
+  weight = 60
+[[menus.main]]
+  name = "Inscritos"
+  pageRef = "/lista-de-inscritos"
+  weight = 70
+[[menus.main]]
+  name = "Galería"
+  pageRef = "/galeria"
+  weight = 80
+[[menus.main]]
+  name = "Nos apoyan"
+  pageRef = "/nos-apoyan"
+  weight = 90
+[[menus.main]]
+  name = "Contacto"
+  pageRef = "/contacto"
+  weight = 100

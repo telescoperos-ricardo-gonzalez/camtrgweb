@@ -1,0 +1,6 @@
+{{- $c := site.Data.edicion.charlas -}}
+{{- if $c.abiertas }}
+<p class="cta-line">¿Quieres presentar una charla o taller? <a class="btn btn-secondary" href="{{ $c.formulario }}" target="_blank" rel="noopener">Postula tu charla o taller</a></p>
+{{- else }}
+<p class="cta-line muted">Las postulaciones de charlas y talleres están cerradas.</p>
+{{- end }}

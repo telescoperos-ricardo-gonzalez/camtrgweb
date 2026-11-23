@@ -1,0 +1,60 @@
+# Agrupaciones e instituciones que apoyan el campamento.
+# logo: archivo en assets/images/apoyos/. web: opcional.
+# Faltan los logos de CAACH (Comunidad Astronómica Aficionada Chilena) y
+# Escuela de Astronautas Chile: aparecían en el sitio Wix pero no se pudieron recuperar.
+- nombre: Observatorio Astronómico Roan Jasé
+  logo: roan-jase.jpg
+- nombre: AstroErrantes
+  logo: astroerrantes.jpg
+- nombre: Astronomía Solar Educativa
+  logo: astronomia-solar-educativa.jpg
+- nombre: Astro Dinos
+  logo: astro-dinos.png
+- nombre: Eclipse Aventura
+  logo: eclipse-aventura.jpg
+- nombre: Astronor
+  logo: astronor.jpg
+- nombre: Corona Borealis
+  logo: corona-borealis.png
+- nombre: Pequeña Galaxia
+  logo: pequena-galaxia.jpg
+- nombre: Cástor y Póllux
+  logo: castor-y-pollux.png
+- nombre: Astronomía Urbana
+  logo: astronomia-urbana.png
+- nombre: Desierto Arte
+  logo: desierto-arte.jpg
+- nombre: WasherScoperos
+  logo: washerscoperos.jpg
+- nombre: CEA
+  logo: cea-iso.jpg
+- nombre: Astronomía San Fernando
+  logo: astronomia-san-fernando.jpg
+- nombre: "(sin nombre: revisar)"
+  logo: sin-nombre-20190705.png
+- nombre: Parque de la Ciencia
+  logo: parque-de-la-ciencia.png
+- nombre: Quyllur
+  logo: quyllur.jpg
+- nombre: Astrorion
+  logo: astrorion.png
+- nombre: Astronomía Ñuble
+  logo: astronomia-nuble.jpg
+- nombre: Orión
+  logo: orion.jpg
+- nombre: SAVAL
+  logo: saval.png
+- nombre: Corona Australis
+  logo: corona-australis.png
+- nombre: OIP
+  logo: oip.jpg
+- nombre: Astro Itihue San Carlos
+  logo: astro-itihue-san-carlos.jpg
+- nombre: Club CAYLO
+  logo: club-caylo.png
+- nombre: Observatorio Pocuro
+  logo: observatorio-pocuro.png
+- nombre: "Astronomía para tocar, escuchar y sentir"
+  logo: astronomia-tocar-escuchar-sentir.jpg
+- nombre: Universe Awareness
+  logo: universe-awareness.jpg

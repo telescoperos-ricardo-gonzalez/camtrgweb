@@ -1,0 +1,45 @@
+<!doctype html>
+{{- $tema := site.Params.tema | default "noche" }}
+{{- $selector := site.Params.selectorTema }}
+<html lang="{{ site.Language.LanguageCode | default "es" }}" data-tema="{{ $tema }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- if $selector }}
+  <script>
+    (function () { /* theme preview: ?tema=clasico in the URL, else last choice */
+      var t = new URLSearchParams(location.search).get("tema");
+      if (!t) { try { t = localStorage.getItem("tema"); } catch (e) {} }
+      if (t === "noche" || t === "clasico") document.documentElement.dataset.tema = t;
+    })();
+  </script>
+  {{- end }}
+  {{- if or $selector (eq $tema "clasico") }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Jura:wght@400;700&display=swap">
+  {{- end }}
+  {{- $ed := site.Data.edicion }}
+  <title>{{ if .IsHome }}{{ $ed.nombre_corto }} | {{ site.Title }}{{ else }}{{ .Title }} | {{ $ed.nombre_corto }}{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
+  {{- with resources.Get site.Params.ogImage }}
+  {{- $og := .Fill "1200x630 Center q80" }}
+  <meta property="og:image" content="{{ $og.Permalink }}">
+  {{- end }}
+  <meta property="og:title" content="{{ if .IsHome }}{{ $ed.nombre }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- $css := slice (resources.Get "css/main.css") (resources.Get "css/tema-clasico.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body>
+  {{ partial "header.html" . }}
+  <main id="contenido">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{- if $selector }}{{ partial "selector-tema.html" . }}{{ end }}
+</body>
+</html>

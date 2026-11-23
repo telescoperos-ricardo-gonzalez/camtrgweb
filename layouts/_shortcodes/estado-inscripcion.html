@@ -1,0 +1,9 @@
+{{- $i := site.Data.edicion.inscripciones -}}
+<div class="estado {{ if $i.abiertas }}abierta{{ else }}cerrada{{ end }}">
+  {{- if $i.abiertas }}
+  <p><strong>¡Inscripciones abiertas!</strong> Cupo máximo: {{ $i.cupo }} participantes.</p>
+  {{- else }}
+  <p><strong>Las inscripciones están cerradas.</strong> Te esperamos en la próxima edición.</p>
+  {{- end }}
+  {{ partial "boton-inscripcion.html" . }}
+</div>

@@ -1,0 +1,28 @@
+{{- /*
+  Floating theme switcher, used to present design options.
+  Turn off with params.selectorTema = false in hugo.toml.
+*/ -}}
+<div class="selector-tema" role="group" aria-label="Tema visual">
+  <span>Tema:</span>
+  <button type="button" data-set-tema="noche">Noche</button>
+  <button type="button" data-set-tema="clasico">Clásico</button>
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  function mark() {
+    document.querySelectorAll("[data-set-tema]").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.setTema === root.dataset.tema);
+    });
+  }
+  document.querySelectorAll("[data-set-tema]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      root.dataset.tema = b.dataset.setTema;
+      try { localStorage.setItem("tema", b.dataset.setTema); } catch (e) {}
+      var u = new URL(location.href); u.searchParams.delete("tema"); history.replaceState(null, "", u);
+      mark();
+    });
+  });
+  mark();
+})();
+</script>

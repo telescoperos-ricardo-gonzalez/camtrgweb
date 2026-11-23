@@ -1,0 +1,55 @@
+{{ define "main" }}
+{{- $ed := site.Data.edicion }}
+<section class="hero">
+  {{- with resources.Get "images/foto-grupal-2026.jpg" }}
+  {{- $s := .Resize "900x webp q75" }}{{ $l := .Resize "1800x webp q75" }}
+  <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 900w, {{ $l.RelPermalink }} 1800w" sizes="100vw" alt="">
+  {{- end }}
+  <div class="wrap hero-content">
+    <p class="eyebrow">{{ $ed.numero }} Campamento Científico Astronómico</p>
+    <h1>CAM TRG {{ $ed.anio }}</h1>
+    <p class="hero-date">{{ $ed.fechas.texto }}</p>
+    <p class="hero-place">{{ $ed.lugar.nombre }} · Carén, Región de Coquimbo</p>
+    <div class="hero-actions">
+      {{ partial "boton-inscripcion.html" . }}
+      <a class="btn btn-ghost" href="{{ "programa/" | relURL }}">Ver programa</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap home-grid">
+  <article class="prose">
+    {{ .Content }}
+  </article>
+  <aside class="home-aside">
+    {{- with resources.Get "images/afiche-2026.png" }}
+    {{- $a := .Resize "640x webp q80" }}
+    <a href="{{ .RelPermalink }}" target="_blank" rel="noopener"><img class="afiche" src="{{ $a.RelPermalink }}" width="{{ $a.Width }}" height="{{ $a.Height }}" alt="Afiche {{ $ed.nombre }}" loading="lazy"></a>
+    {{- end }}
+  </aside>
+</section>
+
+<section class="wrap cards">
+  {{- $cards := slice
+    (dict "t" "Cómo llegar" "d" "Transporte público y vehículo particular hasta Carén." "u" "/donde-y-como-llegar/")
+    (dict "t" "Alojamiento" "d" "Camping con servicios, o cabañas y hostales." "u" "/alojamiento/")
+    (dict "t" "Inscripción y aranceles" "d" "Alternativas, valores y datos de pago." "u" "/inscripcion/")
+    (dict "t" "Galería" "d" "Fotos de campamentos anteriores." "u" "/galeria/")
+  }}
+  {{- range $cards }}
+  <a class="card" href="{{ strings.TrimPrefix "/" .u | relURL }}"><h3>{{ .t }}</h3><p>{{ .d }}</p></a>
+  {{- end }}
+</section>
+
+<section class="wrap organizers">
+  <h2>Organizan</h2>
+  <ul class="logo-row">
+    {{- range $ed.organizadores }}
+    <li>
+      {{- with resources.Get .logo }}{{ $l := .Resize "x160 webp" }}<img src="{{ $l.RelPermalink }}" alt="" height="80" loading="lazy">{{ end }}
+      <span>{{ .nombre }}</span>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{ end }}

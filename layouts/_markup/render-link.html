@@ -1,0 +1,8 @@
+{{- /* Markdown links: make "/path" links respect baseURL (works under a subpath, e.g. <owner>.github.io/camtrgweb/). */ -}}
+{{- $href := .Destination -}}
+{{- if and (hasPrefix $href "/") (not (hasPrefix $href "//")) -}}
+  {{- $href = strings.TrimPrefix "/" $href | relURL -}}
+{{- end -}}
+{{- $external := hasPrefix $href "http" -}}
+<a href="{{ $href | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- /* chomp trailing newline */ -}}

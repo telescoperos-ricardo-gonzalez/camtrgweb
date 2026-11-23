@@ -1,0 +1,3 @@
+{{- $c := site.Data.edicion.contacto -}}
+<a href="mailto:{{ $c.email_general }}">{{ $c.email_general }}</a> o al teléfono <a href="tel:{{ $c.telefono_link }}">{{ $c.telefono }}</a>
+{{- /* trim */ -}}

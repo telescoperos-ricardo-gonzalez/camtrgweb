@@ -1,0 +1,11 @@
+<div class="menu-dias">
+  {{- range site.Data.alimentacion }}
+  <section class="menu-dia">
+    <h3>{{ .dia }}</h3>
+    {{- range .comidas }}
+    <h4>{{ .nombre }}</h4>
+    <ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+    {{- end }}
+  </section>
+  {{- end }}
+</div>

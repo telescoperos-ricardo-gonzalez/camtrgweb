@@ -1,0 +1,39 @@
+# Programa por día. Cada actividad: hora, titulo, expositor (opcional), lugar (opcional), tipo (charla|taller|observacion|comida|general).
+# NOTA: el programa detallado 2026 estaba en una tabla de Wix que no se pudo recuperar
+# automáticamente. Copiarlo desde https://www.camtrg.cl/programa mientras el sitio siga en línea.
+- dia: Viernes 20 de marzo
+  actividades:
+    - hora: "Desde la mañana"
+      titulo: Llegada de participantes
+      tipo: general
+    - hora: "Mediodía"
+      titulo: Almuerzo
+      tipo: comida
+    - hora: "14:00"
+      titulo: Inicio de acreditaciones (todo el día)
+      tipo: general
+    - hora: "19:00 – 21:00"
+      titulo: Cena
+      tipo: comida
+    - hora: "Noche"
+      titulo: Observación astronómica y astrofotografía
+      tipo: observacion
+- dia: Sábado 21 de marzo
+  actividades:
+    - hora: "Mañana"
+      titulo: Desayuno y continuación de acreditaciones
+      tipo: general
+    - hora: "Todo el día"
+      titulo: Charlas y talleres
+      tipo: charla
+    - hora: "Noche"
+      titulo: Observación astronómica
+      tipo: observacion
+- dia: Domingo 22 de marzo
+  actividades:
+    - hora: "Mañana"
+      titulo: Charlas y talleres
+      tipo: charla
+    - hora: "Mediodía"
+      titulo: Almuerzo y despedida
+      tipo: comida

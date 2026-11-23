@@ -1,0 +1,22 @@
+<div class="programa">
+  {{- range site.Data.programa }}
+  <section class="programa-dia">
+    <h3>{{ .dia }}</h3>
+    <table>
+      <thead><tr><th scope="col">Hora</th><th scope="col">Actividad</th></tr></thead>
+      <tbody>
+      {{- range .actividades }}
+        <tr class="tipo-{{ .tipo | default "general" }}">
+          <td class="hora">{{ .hora }}</td>
+          <td>
+            <strong>{{ .titulo }}</strong>
+            {{- with .expositor }}<br><span class="expositor">{{ . }}</span>{{ end }}
+            {{- with .lugar }}<br><span class="lugar">{{ . }}</span>{{ end }}
+          </td>
+        </tr>
+      {{- end }}
+      </tbody>
+    </table>
+  </section>
+  {{- end }}
+</div>

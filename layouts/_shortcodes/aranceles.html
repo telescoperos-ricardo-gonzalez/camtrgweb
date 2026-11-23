@@ -1,0 +1,15 @@
+{{- $ed := site.Data.edicion -}}
+<div class="aranceles">
+  {{- range $ed.aranceles }}
+  <div class="arancel{{ if .cabana }} cabana{{ end }}">
+    <p class="arancel-nombre">{{ .nombre }}</p>
+    <h3>{{ .modalidad }}</h3>
+    <p class="arancel-valor">{{ partial "clp.html" .valor }}</p>
+    <ul>
+      {{- range .incluye }}<li>{{ . }}</li>{{ end }}
+    </ul>
+    {{- if .cabana }}<p class="arancel-nota">Antes de elegir esta alternativa, reserva tu cabaña con {{ $ed.contacto.email_general }} o al {{ $ed.contacto.telefono }}.</p>{{ end }}
+  </div>
+  {{- end }}
+</div>
+<p class="muted">Los valores son los mismos para expositores y asistentes.</p>

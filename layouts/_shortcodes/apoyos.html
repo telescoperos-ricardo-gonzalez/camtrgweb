@@ -1,0 +1,10 @@
+<ul class="apoyos">
+  {{- range site.Data.apoyos }}
+  <li>
+    {{- $nombre := .nombre }}
+    {{- $img := resources.Get (printf "images/apoyos/%s" .logo) }}
+    {{- with $img }}{{ $l := .Fit "320x200 webp q80" }}<img src="{{ $l.RelPermalink }}" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="Logo {{ $nombre }}" loading="lazy">{{ end }}
+    {{- if .web }}<a href="{{ .web }}" target="_blank" rel="noopener">{{ .nombre }}</a>{{ else }}<span>{{ .nombre }}</span>{{ end }}
+  </li>
+  {{- end }}
+</ul>

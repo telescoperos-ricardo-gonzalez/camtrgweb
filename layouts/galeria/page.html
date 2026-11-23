@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<div class="wrap">
+  <p><a href="{{ .Parent.RelPermalink }}">← Todas las galerías</a></p>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <div class="gallery">
+    {{- range .Resources.ByType "image" }}
+    {{- $thumb := .Fill "480x360 Center webp q75" }}
+    {{- $full := .Fit "1920x1920 webp q82" }}
+    <a href="{{ $full.RelPermalink }}" target="_blank" rel="noopener">
+      <img src="{{ $thumb.RelPermalink }}" width="480" height="360" alt="Foto {{ $.Title }}" loading="lazy">
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{ end }}
