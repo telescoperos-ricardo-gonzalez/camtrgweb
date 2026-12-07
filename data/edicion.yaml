@@ -4,30 +4,35 @@
 #  programa.yaml y alimentacion.yaml.
 # ─────────────────────────────────────────────────────────────
 
-numero: XII
-anio: 2026
-nombre_corto: CAM TRG 2026
-nombre: XII Campamento Científico Astronómico TRG
+numero: XIII
+anio: 2027
+nombre_corto: CAM TRG 2027
+nombre: XIII Campamento Científico Astronómico TRG
 
 fechas:
-  inicio: 2026-03-20
-  fin: 2026-03-22
-  texto: Viernes 20 a domingo 22 de marzo de 2026
+  inicio: 2027-04-09
+  fin: 2027-04-11
+  texto: Viernes 9 a domingo 11 de abril de 2027
+
+# Foto de fondo de la portada (ruta dentro de assets/).
+# posicion = qué parte de la foto se mantiene visible cuando se recorta
+# (valor CSS object-position: "center", "center top", "center bottom", "center 80%"...).
+# texto = "abajo" (por defecto) o "arriba": dónde va el título, para no tapar
+# lo importante de la foto.
+portada:
+  imagen: images/portada-pocuro.jpg
+  posicion: center bottom
+  texto: arriba
 
 lugar:
-  nombre: Complejo Turístico Valle del Sol
-  direccion: Mac Iver s/n, Carén, comuna de Monte Patria, Región de Coquimbo
-  web: http://www.valledelsol.cl
-  mapa: https://www.google.com/maps/search/?api=1&query=Complejo+Tur%C3%ADstico+Valle+del+Sol+Car%C3%A9n
+  nombre: Observatorio Pocuro
+  zona: Calle Larga, Región de Valparaíso   # se muestra en la portada junto al nombre
+  direccion: Ruta E-883 número 101, Calle Larga, Región de Valparaíso
+  mapa: https://www.google.com/maps/search/?api=1&query=Observatorio+Pocuro
 
 organizadores:
   - nombre: Agrupación Telescoperos Ricardo González (TRG)
     logo: images/logo-trg.png
-  - nombre: Complejo Turístico Valle del Sol
-    logo: images/logo-valle-del-sol.jpg
-    web: http://www.valledelsol.cl
-  - nombre: AstroErrantes Rancagua
-    logo: images/logo-astroerrantes.jpg
 
 # Inscripción de participantes
 inscripciones:
@@ -35,7 +40,7 @@ inscripciones:
   formulario: https://forms.gle/Jq3oV7mA5kUFrs129
   cupo: 100
   abono: 10000                   # CLP, reserva el cupo; se descuenta del total
-  fecha_limite_saldo: 15 de marzo de 2026
+  fecha_limite_saldo: 15 de marzo de 2027
 
 # Postulación de charlas y talleres
 charlas:
@@ -61,7 +66,7 @@ banco:
   titular: Astro Errantes Astronomía Educativa Ltda
   rut: 77.824.436-5
   email: astroerrantesrancagua@gmail.com
-  glosa: Pago arancel CAM TRG 2026, nombre(s) de los participantes y alternativa elegida
+  glosa: Pago arancel CAM TRG 2027, nombre(s) de los participantes y alternativa elegida
 
 # Aranceles (CLP). cabana: true = requiere reservar cabaña antes por correo/teléfono.
 aranceles:
@@ -70,8 +75,8 @@ aranceles:
     valor: 65000
     cabana: false
     incluye:
-      - Llegada el viernes 20 de marzo
-      - Alimentación desde el almuerzo del viernes hasta el almuerzo del domingo 22 (7 comidas)
+      - Llegada el viernes 9 de abril
+      - Alimentación desde el almuerzo del viernes hasta el almuerzo del domingo 11 (7 comidas)
       - Alojamiento y estacionamiento en camping de viernes a domingo
       - Uso de baños, duchas y electricidad del camping
       - Participación en todas las actividades del campamento
@@ -80,7 +85,7 @@ aranceles:
     valor: 46000
     cabana: false
     incluye:
-      - Llegada el sábado 21 de marzo
+      - Llegada el sábado 10 de abril
       - Alimentación desde el desayuno del sábado
       - Todos los demás beneficios de la Alternativa I
   - nombre: Alternativa III
@@ -89,7 +94,7 @@ aranceles:
     cabana: true
     incluye:
       - La cabaña se paga aparte, directamente al complejo
-      - Alimentación desde el almuerzo del viernes 20 hasta el almuerzo del domingo 22 (7 comidas)
+      - Alimentación desde el almuerzo del viernes 9 hasta el almuerzo del domingo 11 (7 comidas)
       - Participación en todas las actividades del campamento
   - nombre: Alternativa IV
     modalidad: Cabaña desde el sábado
@@ -97,5 +102,5 @@ aranceles:
     cabana: true
     incluye:
       - La cabaña se paga aparte, directamente al complejo
-      - Alimentación desde el desayuno del sábado 21 hasta el almuerzo del domingo 22
+      - Alimentación desde el desayuno del sábado 10 hasta el almuerzo del domingo 11
       - Participación en todas las actividades del campamento

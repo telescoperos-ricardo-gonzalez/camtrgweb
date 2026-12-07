@@ -100,6 +100,12 @@ h3 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; }
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(10,17,40,.15) 0%, rgba(10,17,40,.55) 50%, var(--bg) 100%);
 }
+/* Title over the sky, photo subject left clear at the bottom (data: portada.texto: arriba). */
+.hero-texto-arriba { align-items: flex-start; min-height: min(88vh, 760px); }
+.hero-texto-arriba::after {
+  background: linear-gradient(180deg, rgba(10,17,40,.7) 0%, rgba(10,17,40,.25) 45%, rgba(10,17,40,0) 70%, rgba(10,17,40,0) 88%, var(--bg) 100%);
+}
+.hero-texto-arriba .hero-content { padding-top: 3rem; padding-bottom: 0; }
 .hero-content { position: relative; z-index: 1; padding-top: 6rem; padding-bottom: 3rem; width: 100%; }
 .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; color: var(--accent); margin: 0; font-weight: 600; }
 .hero h1 { font-size: clamp(2.6rem, 8vw, 5rem); margin: .2rem 0; text-shadow: 0 2px 24px rgba(0,0,0,.6); }

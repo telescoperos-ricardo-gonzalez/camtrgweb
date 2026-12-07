@@ -1,15 +1,18 @@
 {{ define "main" }}
 {{- $ed := site.Data.edicion }}
-<section class="hero">
-  {{- with resources.Get "images/foto-grupal-2026.jpg" }}
-  {{- $s := .Resize "900x webp q75" }}{{ $l := .Resize "1800x webp q75" }}
-  <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 900w, {{ $l.RelPermalink }} 1800w" sizes="100vw" alt="">
+<section class="hero{{ if eq $ed.portada.texto "arriba" }} hero-texto-arriba{{ end }}">
+  {{- with resources.Get ($ed.portada.imagen | default "images/foto-grupal-2026.jpg") }}
+  {{- /* Never upscale: cap each size at the original width. */ -}}
+  {{- $ws := cond (lt .Width 900) .Width 900 }}{{ $wl := cond (lt .Width 1800) .Width 1800 }}
+  {{- $s := .Resize (printf "%dx webp q75" $ws) }}{{ $l := .Resize (printf "%dx webp q80" $wl) }}
+  <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $ws }}w, {{ $l.RelPermalink }} {{ $wl }}w" sizes="100vw" alt=""
+    {{- with $ed.portada.posicion }} style="object-position: {{ . | safeCSS }}"{{ end }}>
   {{- end }}
   <div class="wrap hero-content">
     <p class="eyebrow">{{ $ed.numero }} Campamento Científico Astronómico</p>
     <h1>CAM TRG {{ $ed.anio }}</h1>
     <p class="hero-date">{{ $ed.fechas.texto }}</p>
-    <p class="hero-place">{{ $ed.lugar.nombre }} · Carén, Región de Coquimbo</p>
+    <p class="hero-place">{{ $ed.lugar.nombre }}{{ with $ed.lugar.zona }} · {{ . }}{{ end }}</p>
     <div class="hero-actions">
       {{ partial "boton-inscripcion.html" . }}
       <a class="btn btn-ghost" href="{{ "programa/" | relURL }}">Ver programa</a>

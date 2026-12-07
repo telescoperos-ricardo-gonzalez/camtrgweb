@@ -79,6 +79,9 @@ html[data-tema="clasico"] .btn-disabled { background: #e6ecfa; color: #3b6fd8; b
 html[data-tema="clasico"] .hero::after {
   background: linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.45) 55%, rgba(0,0,0,.65) 100%);
 }
+html[data-tema="clasico"] .hero-texto-arriba::after {
+  background: linear-gradient(180deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,0) 70%);
+}
 html[data-tema="clasico"] .hero h1 { font-family: var(--font-display); font-weight: 400; color: #fff; }
 html[data-tema="clasico"] .hero .eyebrow { color: var(--turquoise); }
 html[data-tema="clasico"] .hero-date { color: #fff; }
