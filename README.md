@@ -4,7 +4,7 @@ Website for the **Campamento Científico Astronómico TRG**: a [Hugo](https://go
 
 ## Run locally
 
-Requires Hugo **extended**, version 0.153 or newer.
+Requires Hugo **extended**, version 0.163 or newer (uses `hugo.Data`, `locale` and per-format image quality).
 
 ```sh
 hugo server        # http://localhost:1313, live reload

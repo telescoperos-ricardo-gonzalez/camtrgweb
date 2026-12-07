@@ -1,7 +1,7 @@
 <!doctype html>
 {{- $tema := site.Params.tema | default "noche" }}
 {{- $selector := site.Params.selectorTema }}
-<html lang="{{ site.Language.LanguageCode | default "es" }}" data-tema="{{ $tema }}">
+<html lang="{{ site.Language.Locale | default "es" }}" data-tema="{{ $tema }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Jura:wght@400;700&display=swap">
   {{- end }}
-  {{- $ed := site.Data.edicion }}
+  {{- $ed := hugo.Data.edicion }}
   <title>{{ if .IsHome }}{{ $ed.nombre_corto }} | {{ site.Title }}{{ else }}{{ .Title }} | {{ $ed.nombre_corto }}{{ end }}</title>
   <meta name="description" content="{{ .Description | default site.Params.description }}">
   <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">

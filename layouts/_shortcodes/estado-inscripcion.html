@@ -1,4 +1,4 @@
-{{- $i := site.Data.edicion.inscripciones -}}
+{{- $i := hugo.Data.edicion.inscripciones -}}
 <div class="estado {{ if $i.abiertas }}abierta{{ else }}cerrada{{ end }}">
   {{- if $i.abiertas }}
   <p><strong>¡Inscripciones abiertas!</strong> Cupo máximo: {{ $i.cupo }} participantes.</p>

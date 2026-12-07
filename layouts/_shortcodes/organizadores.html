@@ -1,6 +1,6 @@
 <h2>Organizan</h2>
 <ul class="logo-row">
-  {{- range site.Data.edicion.organizadores }}
+  {{- range hugo.Data.edicion.organizadores }}
   <li>
     {{- with resources.Get .logo }}{{ $l := .Resize "x160 webp" }}<img src="{{ $l.RelPermalink }}" alt="" height="80" loading="lazy">{{ end }}
     {{- if .web }}<a href="{{ .web }}" target="_blank" rel="noopener">{{ .nombre }}</a>{{ else }}<span>{{ .nombre }}</span>{{ end }}

@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $ed := site.Data.edicion }}
+{{- $ed := hugo.Data.edicion }}
 <section class="hero{{ if eq $ed.portada.texto "arriba" }} hero-texto-arriba{{ end }}">
   {{- with resources.Get ($ed.portada.imagen | default "images/foto-grupal-2026.jpg") }}
   {{- /* Never upscale: cap each size at the original width. */ -}}

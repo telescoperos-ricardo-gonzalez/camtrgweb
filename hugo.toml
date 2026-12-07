@@ -1,5 +1,5 @@
 baseURL = "https://www.camtrg.cl/"
-languageCode = "es-cl"
+locale = "es-cl"
 defaultContentLanguage = "es"
 title = "Campamento Científico Astronómico TRG"
 disableKinds = ["taxonomy", "term", "rss"]
@@ -18,8 +18,11 @@ enableRobotsTXT = true
   unsafe = true   # allow small inline HTML in content files
 
 [imaging]
-  quality = 80
   resampleFilter = "Lanczos"
+  [imaging.jpeg]
+    quality = 80
+  [imaging.webp]
+    quality = 80
 
 # Main menu. Order = weight.
 [[menus.main]]

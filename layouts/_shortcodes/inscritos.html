@@ -2,7 +2,7 @@
   Renders the public registrant list from a Google Sheet tab published as CSV
   (data/edicion.yaml → inscritos_csv). The tab must contain ONLY public columns.
 */ -}}
-{{- $url := site.Data.edicion.inscritos_csv -}}
+{{- $url := hugo.Data.edicion.inscritos_csv -}}
 {{- if $url }}
 <div id="inscritos" class="inscritos" data-csv="{{ $url }}">
   <p class="muted">Cargando lista de inscritos…</p>

@@ -1,4 +1,4 @@
 {{- /* Prints a value from data/edicion.yaml by dotted path. Usage: {{< edicion "inscripciones.cupo" >}} */ -}}
-{{- $v := site.Data.edicion -}}
+{{- $v := hugo.Data.edicion -}}
 {{- range split (.Get 0) "." }}{{ $v = index $v . }}{{ end -}}
 {{- $v -}}

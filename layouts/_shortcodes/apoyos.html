@@ -1,5 +1,5 @@
 <ul class="apoyos">
-  {{- range site.Data.apoyos }}
+  {{- range hugo.Data.apoyos }}
   <li>
     {{- $nombre := .nombre }}
     {{- $img := resources.Get (printf "images/apoyos/%s" .logo) }}

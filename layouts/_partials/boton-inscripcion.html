@@ -1,4 +1,4 @@
-{{- $ed := site.Data.edicion }}
+{{- $ed := hugo.Data.edicion }}
 {{- if $ed.inscripciones.abiertas }}
 <a class="btn btn-primary" href="{{ $ed.inscripciones.formulario }}" target="_blank" rel="noopener">Inscríbete aquí</a>
 {{- else }}

@@ -1,4 +1,4 @@
-{{- $ed := site.Data.edicion -}}
+{{- $ed := hugo.Data.edicion -}}
 <div class="aranceles">
   {{- range $ed.aranceles }}
   <div class="arancel{{ if .cabana }} cabana{{ end }}">

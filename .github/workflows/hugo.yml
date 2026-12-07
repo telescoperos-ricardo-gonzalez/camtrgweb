@@ -24,7 +24,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.153.0   # keep in sync with the local version (hugo version)
+      HUGO_VERSION: 0.171.1   # keep in sync with the local version (hugo version)
     steps:
       - name: Install Hugo CLI
         run: |

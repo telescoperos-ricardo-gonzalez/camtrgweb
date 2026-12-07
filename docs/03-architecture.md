@@ -11,7 +11,7 @@ Status: **implemented, not yet deployed** (2026-11-22)
 
 ## Decision
 
-A **static site on GitHub Pages**, built with **Hugo** (extended, 0.153) and deployed by GitHub Actions on every push to `main`. The workflow mirrors the sibling `lilas-solutions.github.io` project. Differences: the Hugo version is pinned to match local, there's no theme submodule (custom layouts, nothing external to break), and the timezone is America/Santiago.
+A **static site on GitHub Pages**, built with **Hugo** (extended, ≥ 0.163) and deployed by GitHub Actions on every push to `main`. The workflow mirrors the sibling `lilas-solutions.github.io` project. Differences: the Hugo version is pinned to match local, there's no theme submodule (custom layouts, nothing external to break), and the timezone is America/Santiago.
 
 Why Hugo (decided 2026-11-22, Astro also considered):
 - A single binary with no `node_modules`. That matters for a site touched once a year.
