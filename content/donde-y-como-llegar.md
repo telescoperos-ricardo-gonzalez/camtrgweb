@@ -1,10 +1,10 @@
 ---
 title: Dónde y cómo llegar
-description: Cómo llegar al Complejo Turístico Valle del Sol en Carén, Monte Patria, en transporte público o vehículo particular.
-image: images/portada-2026.jpg
+description: Cómo llegar al Observatorio Pocuro, ubicado en Calle Larga, Región de Valparaíso, en transporte público o vehículo particular.
+image: images/foto-de-prueba.jpg
 ---
 
-El campamento se realiza en el **Complejo Turístico Valle del Sol** ([www.valledelsol.cl](http://www.valledelsol.cl)), ubicado en Carén, comuna de Monte Patria, Región de Coquimbo. El camino pasa por el frente del complejo.
+El campamento se realiza en el **Observatorio Pocuro**, ubicado en la comuna de Calle Larga, Región de Valparaíso, . El camino pasa por el frente del complejo.
 
 {{< mapa >}}
 
