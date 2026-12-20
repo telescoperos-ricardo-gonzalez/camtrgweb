@@ -1,23 +1,17 @@
 ---
 title: Alojamiento
-description: Modalidades de alojamiento en el campamento, camping o cabaña.
+description: Modalidades de alojamiento en el campamento
 image: images/alojamiento.jpg
 ---
 
-Para alojarse en el campamento existen dos modalidades:
-
-## En camping
+Para alojarse en el campamento sólo existe la modalidad de camping:
 
 Cada persona debe traer su **carpa, colchón, saco de dormir** y elementos necesarios. El camping cuenta con baños, duchas con agua caliente, lavaderos, basureros, árboles para sombra y electricidad.
 
-El arancel incluye camping, participación en talleres, observación nocturna, charlas y servicio de comidas.
+El arancel incluye el sitio y todas sus facilidades, participación en talleres, observación nocturna y diurna, charlas y servicio de comidas.
 
-## En cabaña
+## Si no desea acampar
 
-Hay cabañas para seis y cuatro personas, y hostales para tres personas. Para reservar, contactar a {{< contacto-general >}}.
+Hay lugares para alojar en las cercanías del recinto, las que se ponen a disposición a continuación. En este caso, se puede elegir entre la Alternativa III y la Alternativa IV en el formulario de inscripción.(/inscripcion/#aranceles).
 
-El valor de la cabaña se paga aparte. Si eliges alojamiento en cabaña, con la inscripción solo pagas el servicio de comidas y la participación en el campamento (ver [Alternativas III y IV](/inscripcion/#aranceles)).
-
-{{< aviso >}}
-**Importante:** la inscripción en el formulario **no** reserva la cabaña automáticamente. Antes de elegir un arancel con cabaña, confirma la disponibilidad por correo o teléfono.
-{{< /aviso >}}
+Usted debe hacer la reserva en algún lugar de su elección y le recomendamos hacerlo antes de inscribirse.

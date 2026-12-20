@@ -2,16 +2,10 @@
 # logo: archivo en assets/images/apoyos/. web: opcional.
 # Faltan los logos de CAACH (Comunidad Astronómica Aficionada Chilena) y
 # Escuela de Astronautas Chile: aparecían en el sitio Wix pero no se pudieron recuperar.
-- nombre: Observatorio Astronómico Roan Jasé
-  logo: roan-jase.jpg
-- nombre: AstroErrantes
-  logo: astroerrantes.jpg
 - nombre: Astronomía Solar Educativa
   logo: astronomia-solar-educativa.jpg
 - nombre: Astro Dinos
   logo: astro-dinos.png
-- nombre: Eclipse Aventura
-  logo: eclipse-aventura.jpg
 - nombre: Astronor
   logo: astronor.jpg
 - nombre: Corona Borealis

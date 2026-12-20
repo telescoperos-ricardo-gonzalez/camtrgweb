@@ -4,7 +4,7 @@ description: Cómo inscribirse en el campamento, aranceles y datos de pago.
 image: images/foto-grupal-2026.jpg
 ---
 
-Bienvenidos al {{< edicion "nombre" >}}, organizado por el Complejo Turístico Valle del Sol, el grupo de aficionados a la astronomía **Telescoperos TRG** y **AstroErrantes Rancagua**.
+Bienvenidos al {{< edicion "nombre" >}}, organizado por el grupo de aficionados a la astronomía **Telescoperos TRG**.
 
 {{< estado-inscripcion >}}
 

@@ -1,11 +1,9 @@
 # Menú por día y comida.
-- dia: Viernes 20 de marzo
+- dia: Viernes 9 de abril
   comidas:
-    - nombre: Almuerzo
-      items: [Entrada, Fondo, Postre, Bebida, Pan]
     - nombre: Cena
       items: [Fondo, "Té, café, hierbas o bebida", Postre]
-- dia: Sábado 21 de marzo
+- dia: Sábado 10 de abril
   comidas:
     - nombre: Desayuno
       items: ["Té, café o hierbas", Sándwich, Jugo, Yogurt y cereal]
@@ -13,7 +11,7 @@
       items: [Entrada, Fondo, Postre, Bebida, Pan]
     - nombre: Cena
       items: [Fondo, "Té, café, leche, hierbas o bebida", Masa dulce (torta o queque)]
-- dia: Domingo 22 de marzo
+- dia: Domingo 11 de abril
   comidas:
     - nombre: Desayuno
       items: ["Té, café, leche o hierbas", Sándwich, Jugo, Compota de fruta de la estación]

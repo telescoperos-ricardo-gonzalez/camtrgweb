@@ -7,7 +7,7 @@
 numero: XIII
 anio: 2027
 nombre_corto: CAM TRG 2027
-nombre: XIII Campamento Científico Astronómico TRG
+nombre: XIII Campamento Científico Astronómico TRG 2027
 
 fechas:
   inicio: 2027-04-09
@@ -40,7 +40,7 @@ inscripciones:
   formulario: https://forms.gle/Jq3oV7mA5kUFrs129
   cupo: 100
   abono: 10000                   # CLP, reserva el cupo; se descuenta del total
-  fecha_limite_saldo: 15 de marzo de 2027
+  fecha_limite_saldo: 2 de abril de 2027
 
 # Postulación de charlas y talleres
 charlas:
@@ -54,53 +54,51 @@ charlas:
 inscritos_csv: ""
 
 contacto:
-  email_general: nelsonveas22@gmail.com
-  email_pagos: astroerrantesrancagua@gmail.com
-  telefono: "+56 9 9544 4565"
-  telefono_link: "+56995444565"
+  email_general: camtrg@gmail.com
+  email_pagos: camtrg.pagos@gmail.com
+  telefono: "+56 9 98212993"
+  telefono_link: "+56998212993"
 
 banco:
-  banco: Banco Estado
-  tipo: Cuenta Corriente
-  numero: "90274107609"
-  titular: Astro Errantes Astronomía Educativa Ltda
-  rut: 77.824.436-5
-  email: astroerrantesrancagua@gmail.com
+  banco: Banco Itaú
+  tipo: Cuenta Vista
+  numero: ""
+  titular: Agrupación Telescoperos Ricardo González (TRG)
+  rut: 5.460.900-0
+  email: camtrg.pagos@gmail.com
   glosa: Pago arancel CAM TRG 2027, nombre(s) de los participantes y alternativa elegida
 
 # Aranceles (CLP). cabana: true = requiere reservar cabaña antes por correo/teléfono.
 aranceles:
   - nombre: Alternativa I
     modalidad: Camping desde el viernes
-    valor: 65000
+    valor: $75.000
     cabana: false
     incluye:
       - Llegada el viernes 9 de abril
-      - Alimentación desde el almuerzo del viernes hasta el almuerzo del domingo 11 (7 comidas)
+      - Alimentación desde la cena del viernes hasta el almuerzo del domingo 11 (6 comidas)
       - Alojamiento y estacionamiento en camping de viernes a domingo
       - Uso de baños, duchas y electricidad del camping
       - Participación en todas las actividades del campamento
   - nombre: Alternativa II
     modalidad: Camping desde el sábado
-    valor: 46000
+    valor: $55.000
     cabana: false
     incluye:
       - Llegada el sábado 10 de abril
-      - Alimentación desde el desayuno del sábado
+      - Alimentación desde el desayuno del sábado hasta el almuerzo del domingo 11 (5 comidas)
       - Todos los demás beneficios de la Alternativa I
   - nombre: Alternativa III
-    modalidad: Cabaña desde el viernes
-    valor: 45000
-    cabana: true
+    modalidad: Llegada el viernes sin alojamiento
+    valor: $59.000
+    cabana: false
     incluye:
-      - La cabaña se paga aparte, directamente al complejo
-      - Alimentación desde el almuerzo del viernes 9 hasta el almuerzo del domingo 11 (7 comidas)
+      - Alimentación desde la cena del viernes 9 hasta el almuerzo del domingo 11 (6 comidas)
       - Participación en todas las actividades del campamento
   - nombre: Alternativa IV
-    modalidad: Cabaña desde el sábado
-    valor: 33000
-    cabana: true
+    modalidad: Llegada el sábado sin alojamiento
+    valor: $47.000
+    cabana: false
     incluye:
-      - La cabaña se paga aparte, directamente al complejo
-      - Alimentación desde el desayuno del sábado 10 hasta el almuerzo del domingo 11
+      - Alimentación desde el desayuno del sábado 10 hasta el almuerzo del domingo 11 (5 comidas)
       - Participación en todas las actividades del campamento

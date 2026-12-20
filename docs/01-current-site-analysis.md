@@ -51,7 +51,7 @@ DNS: `www` CNAME → `cdn3.wixdns.net`; apex A → 185.230.63.x (Wix). No MX, no
 | `/contacto` | Contacto | Wix contact form (name, email, subject, message) |
 | `/coming-soon-01` | (hidden) | Old "X Campamento 2024" teaser page, still published |
 
-Organizers named on the site: Agrupación Telescoperos Ricardo González (TRG), Complejo Turístico Valle del Sol, AstroErrantes Rancagua. Contacts shown publicly: nelsonveas22@gmail.com, +56995444565, astroerrantesrancagua@gmail.com.
+Organizers named on the site: Agrupación Telescoperos Ricardo González (TRG). Contacts shown publicly: camtrg@gmail.com, +56998212993.
 
 ## What was recovered vs. not
 
