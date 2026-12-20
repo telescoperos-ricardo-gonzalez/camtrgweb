@@ -1,23 +1,22 @@
 ---
 title: Inicio
-description: XII Campamento Científico Astronómico TRG, 20 al 22 de marzo de 2026 en Carén, Región de Coquimbo.
+description: XIII Campamento Científico Astronómico TRG, del 9 al 11 de abril de 2027 en Pocuro, comuna de Calle Larga, Región de Valparaíso.
 aliases: [/coming-soon-01/]
 ---
 
 ## ¡Bienvenidos!
 
-Empezando a calentar motores rumbo a la versión XII de nuestro **Campamento Telescoperos**, a realizarse entre el 20 y 22 de marzo de 2026 en las dependencias del **Complejo Turístico Valle del Sol** en Carén, comuna de Monte Patria, Región de Coquimbo, quienes amistosamente nos acogen por segunda vez y ponen sus instalaciones a disposición de los campamenteros.
+Continuando con la tradición, la Agrupación de Telescoperos Ricardo González convoca a su XIII Campamento Científico Astronómico Ricardo González (CAMTRG) que se realizará los días 9, 10 y 11 de abril de 2027.
 
-Estaremos bajo los maravillosos cielos de la IV Región y esperamos que juntos podamos disfrutar de un interesante y entretenido fin de semana, participando en los diferentes talleres y charlas, así como observando con telescopios y/o haciendo hermosas fotos del cielo nocturno.
+Al igual que en años anteriores, la principal motivación del Campamento es reunirnos, tanto aficionados como profesionales del mundo de la astronomía, para compartir experiencias, mostrar nuevas ideas y sociabilizar didácticas y prácticas de trabajo que se han ido desarrollando para así continuar construyendo en conjunto y ampliando cada vez más nuestro quehacer.
 
-*Equipo Organizador CAM TRG 2026*
+En esta oportunidad nuestro anfitrión será la Agrupación Astronómica Aconcagua, organización dedicada a la difusión y enseñanza de la astronomía en el Valle de Aconcagua, y quienes de forma conjunta con la Municipalidad de Calle Larga y la Universidad de Valparaíso gestionan el Observatorio Pocuro en la Comuna de Calle Larga, Región de Valparaíso, lugar donde se realizará el Campamento.
 
-## Hola amigos aficionados
+Esta nueva versión se realizará sólo 2 noches después de la luna nueva de abril. Siempre que las condiciones climáticas nos acompañen, podremos disfrutar de cielos despejados y oscuros, para compartir experiencias de actividades de observación y para que quienes aman la astrofotografía nos puedan brindar hermosas imágenes del cielo nocturno del Valle de Aconcagua.
 
-La **Agrupación Telescoperos Ricardo González**, el **Complejo Turístico Valle del Sol** y **AstroErrantes Rancagua** tienen el agrado de invitarlos al XII Campamento Científico Astronómico TRG 2026, a realizarse entre el viernes 20 y el domingo 22 de marzo de 2026 en el Complejo Turístico Valle del Sol, ubicado en Mac Iver s/n, Carén.
+La astronomía no sólo se vive de noche, por eso, desde el viernes en la tarde hasta el domingo a mediodía realizaremos talleres, charlas y otras actividades, algunas al aire libre y teniendo al Sol como protagonista.
 
-Desde el año 2003, las jornadas telescoperas se orientaron principalmente a miembros de la Agrupación. Pero desde hace 11 años el campamento está abierto a toda la comunidad, con el fin de entregar un espacio participativo a aficionadas y aficionados de todo el país y de todas las edades, con o sin conocimientos previos. Este encuentro busca establecer un diálogo con diversidad de personas, y en especial con niños aficionados, mostrando así una amplia gama de posibilidades que nos permite la astronomía y sus ciencias afines.
+Algunas actividades también estarán abiertas a los habitantes de la comuna, en horarios específicos.
 
-Queremos hacer extensiva esta invitación a todos los aficionados, adultos y niños, para que participemos de una jornada en que se compartan experiencias, se hagan preguntas y sobre todo se abra un canal de comunicación con generaciones que están llamadas a tomar el relevo.
-
-**¡Bienvenidos al CAM TRG 2026!**
+TE ESPERAMOS
+COMITÉ ORGANIZADOR XIII CAMTRG 2027
