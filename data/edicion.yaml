@@ -72,7 +72,7 @@ banco:
 aranceles:
   - nombre: Alternativa I
     modalidad: Camping desde el viernes
-    valor: $75.000
+    valor: 75000
     cabana: false
     incluye:
       - Llegada el viernes 9 de abril
@@ -82,7 +82,7 @@ aranceles:
       - Participación en todas las actividades del campamento
   - nombre: Alternativa II
     modalidad: Camping desde el sábado
-    valor: $55.000
+    valor: 55000
     cabana: false
     incluye:
       - Llegada el sábado 10 de abril
@@ -90,14 +90,14 @@ aranceles:
       - Todos los demás beneficios de la Alternativa I
   - nombre: Alternativa III
     modalidad: Llegada el viernes sin alojamiento
-    valor: $59.000
+    valor: 59000
     cabana: false
     incluye:
       - Alimentación desde la cena del viernes 9 hasta el almuerzo del domingo 11 (6 comidas)
       - Participación en todas las actividades del campamento
   - nombre: Alternativa IV
     modalidad: Llegada el sábado sin alojamiento
-    valor: $47.000
+    valor: 47000
     cabana: false
     incluye:
       - Alimentación desde el desayuno del sábado 10 hasta el almuerzo del domingo 11 (5 comidas)
