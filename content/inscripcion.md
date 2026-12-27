@@ -16,7 +16,7 @@ Bienvenidos al {{< edicion "nombre" >}}, organizado por el grupo de aficionados 
 
 Al recibir tu pago, se marcará como "Pagado" en la lista de inscritos en un plazo de 24 horas hábiles.
 
-- El complejo ha establecido un **cupo de {{< edicion "inscripciones.cupo" >}} participantes**.
+- El recinto ha establecido un **cupo de {{< edicion "inscripciones.cupo" >}} participantes**.
 - El único financiamiento del campamento es el arancel, por lo que **expositores y asistentes pagan el arancel completo**.
 - Si deseas pagar el saldo en **2 cuotas**, escribe a {{< email-pagos >}} indicando las fechas de pago.
 

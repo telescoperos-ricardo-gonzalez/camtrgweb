@@ -7,7 +7,7 @@ aliases: [/desarrolloprograma/]
 
 En el campamento tendremos **charlas, talleres y observaciones astronómicas**.
 
-- Las observaciones se realizan con telescopios de los propios aficionados y con los telescopios del Complejo Valle del Sol. **Puedes traer tu telescopio**: si necesitas ayuda para armarlo u operarlo, más de alguien amablemente querrá ayudarte.
+- Las observaciones se realizan con telescopios de los propios aficionados y con los telescopios del Observatorio Pocuro. **Puedes traer tu telescopio**: si necesitas ayuda para armarlo u operarlo, más de alguien amablemente querrá ayudarte.
 - Habrá una **Feria de Pulgas** para que los interesados presenten artículos, artilugios, instrumentos, libros o dispositivos que deseen intercambiar o vender.
 
 {{< postula-charla >}}

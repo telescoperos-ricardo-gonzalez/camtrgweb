@@ -11,7 +11,7 @@ enableRobotsTXT = true
   # Show the floating theme switcher (for presenting options). Set false once a theme is chosen.
   # Preview links can force a theme with ?tema=clasico or ?tema=noche.
   selectorTema = true
-  description = "Campamento Científico Astronómico organizado por la Agrupación Telescoperos Ricardo González (TRG). Charlas, talleres y observación bajo los cielos de la Región de Coquimbo."
+  description = "Campamento Científico Astronómico organizado por la Agrupación Telescoperos Ricardo González (TRG). Charlas, talleres y observación bajo los cielos de la Región de Valparaíso."
   ogImage = "images/foto-grupal-2026.jpg"
 
 [markup.goldmark.renderer]

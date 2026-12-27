@@ -1,6 +1,6 @@
 # camtrgweb
 
-New website for **CAM TRG**, the annual "Campamento Científico Astronómico" run by the amateur astronomy group *Agrupación Telescoperos Ricardo González (TRG)*, together with AstroErrantes Rancagua and Complejo Turístico Valle del Sol (Carén, Monte Patria, Coquimbo, Chile). The audience is Spanish-speaking, so site content is in **Spanish**.
+New website for **CAM TRG**, the annual "Campamento Científico Astronómico" run by the amateur astronomy group *Agrupación Telescoperos Ricardo González (TRG)*, hosted in 2027 (XIII edition) by Agrupación Astronómica Aconcagua at Observatorio Pocuro (Calle Larga, Región de Valparaíso, Chile). The 2026 edition (XII) was held at Complejo Turístico Valle del Sol (Carén, Región de Coquimbo). The audience is Spanish-speaking, so site content is in **Spanish**.
 
 ## Situation
 

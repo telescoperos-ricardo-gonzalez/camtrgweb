@@ -24,6 +24,10 @@ portada:
   posicion: center bottom
   texto: arriba
 
+# Afiche que se muestra en la página de inicio (ruta dentro de assets/).
+# Ejemplo: images/afiche-2027.png. Vacío = no se muestra.
+afiche: ""
+
 lugar:
   nombre: Observatorio Pocuro
   zona: Calle Larga, Región de Valparaíso   # se muestra en la portada junto al nombre

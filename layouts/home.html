@@ -20,22 +20,23 @@
   </div>
 </section>
 
-<section class="wrap home-grid">
+{{- $afiche := "" }}{{ with $ed.afiche }}{{ $afiche = resources.Get . }}{{ end }}
+<section class="wrap{{ if $afiche }} home-grid{{ end }}">
   <article class="prose">
     {{ .Content }}
   </article>
+  {{- with $afiche }}
   <aside class="home-aside">
-    {{- with resources.Get "images/afiche-2026.png" }}
     {{- $a := .Resize "640x webp q80" }}
     <a href="{{ .RelPermalink }}" target="_blank" rel="noopener"><img class="afiche" src="{{ $a.RelPermalink }}" width="{{ $a.Width }}" height="{{ $a.Height }}" alt="Afiche {{ $ed.nombre }}" loading="lazy"></a>
-    {{- end }}
   </aside>
+  {{- end }}
 </section>
 
 <section class="wrap cards">
   {{- $cards := slice
-    (dict "t" "Cómo llegar" "d" "Transporte público y vehículo particular hasta Carén." "u" "/donde-y-como-llegar/")
-    (dict "t" "Alojamiento" "d" "Camping con servicios, o cabañas y hostales." "u" "/alojamiento/")
+    (dict "t" "Cómo llegar" "d" "Transporte público y vehículo particular hasta el Observatorio Pocuro." "u" "/donde-y-como-llegar/")
+    (dict "t" "Alojamiento" "d" "Camping con servicios, o alojamiento en las cercanías." "u" "/alojamiento/")
     (dict "t" "Inscripción y aranceles" "d" "Alternativas, valores y datos de pago." "u" "/inscripcion/")
     (dict "t" "Galería" "d" "Fotos de campamentos anteriores." "u" "/galeria/")
   }}

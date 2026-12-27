@@ -1,6 +1,6 @@
 ---
 title: Alojamiento
-description: Modalidades de alojamiento en el campamento
+description: Camping en el recinto y opciones para alojar en las cercanías.
 image: images/alojamiento.jpg
 ---
 

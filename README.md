@@ -23,7 +23,7 @@ Almost everything for a new edition lives in `data/`:
 3. **`data/alimentacion.yaml`**: menu per day.
 4. **`data/apoyos.yaml`**: supporter logos (image files go in `assets/images/apoyos/`).
 5. Prose pages in `content/*.md` (welcome text, directions, accommodation…). Search for the old year.
-6. Poster and hero photo: `assets/images/afiche-2026.png`, `assets/images/foto-grupal-2026.jpg` (referenced in `layouts/home.html` and `hugo.toml`).
+6. Images: put the files in `assets/images/`. The home page poster (`afiche`, empty = hidden) and hero photo (`portada`) are set in `data/edicion.yaml`; the social sharing image is `ogImage` in `hugo.toml`.
 7. After the event: create `content/galeria/<año>/index.md` and drop the photos next to it. Hugo resizes them.
 
 ## Visual themes
