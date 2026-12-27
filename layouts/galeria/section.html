@@ -2,6 +2,10 @@
 {{ partial "page-hero.html" . }}
 <div class="wrap">
   <div class="prose">{{ .Content }}</div>
+  {{- /* A single album is shown directly; with two or more, list them as covers. */}}
+  {{- if eq (len .Pages) 1 }}
+  {{ partial "fotos.html" (index .Pages 0) }}
+  {{- else }}
   <div class="album-list">
     {{- range .Pages.ByDate.Reverse }}
     {{- $cover := index (.Resources.ByType "image") 0 }}
@@ -12,5 +16,6 @@
     </a>
     {{- end }}
   </div>
+  {{- end }}
 </div>
 {{ end }}

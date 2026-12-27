@@ -55,5 +55,5 @@
 })();
 </script>
 {{- else }}
-<div class="aviso"><p>La lista de inscritos se publicará cuando se abran las inscripciones de la próxima edición.</p></div>
+<div class="aviso"><p>{{ if hugo.Data.edicion.inscripciones.abiertas }}Pronto publicaremos aquí la lista de inscritos.{{ else }}La lista de inscritos se publicará cuando se abran las inscripciones de la próxima edición.{{ end }}</p></div>
 {{- end }}

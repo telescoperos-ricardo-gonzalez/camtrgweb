@@ -33,6 +33,7 @@ lugar:
   zona: Calle Larga, Región de Valparaíso   # se muestra en la portada junto al nombre
   direccion: Ruta E-883 número 101, Calle Larga, Región de Valparaíso
   mapa: https://www.google.com/maps/search/?api=1&query=Observatorio+Pocuro
+  mapa_imagen: images/mapa-pocuro.png   # imagen en "Cómo llegar" (ruta dentro de assets/); vacío = sin imagen
 
 organizadores:
   - nombre: Agrupación Telescoperos Ricardo González (TRG)
@@ -40,16 +41,16 @@ organizadores:
 
 # Inscripción de participantes
 inscripciones:
-  abiertas: false                # true = muestra botones "Inscríbete"; false = "Inscripciones cerradas"
-  formulario: https://forms.gle/Jq3oV7mA5kUFrs129
+  abiertas: true                # true = muestra botones "Inscríbete"; false = "Inscripciones cerradas"
+  formulario: https://docs.google.com/forms/d/e/1FAIpQLScJktwVSMzDrjRbPzT-SVqeRlWxuWW_u1arK2aY_x5IN9LKtA/viewform
   cupo: 100
   abono: 10000                   # CLP, reserva el cupo; se descuenta del total
   fecha_limite_saldo: 2 de abril de 2027
 
 # Postulación de charlas y talleres
 charlas:
-  abiertas: false
-  formulario: https://forms.gle/Z9sjetJ9sNh8cDaV6
+  abiertas: true
+  formulario: https://docs.google.com/forms/d/e/1FAIpQLSdxKerr9phTqg4KPVpAG66KwDkdJDS7seOftMz_lBC5kM6XVg/viewform
 
 # Lista de inscritos: URL CSV de una pestaña PÚBLICA de la planilla de Google
 # (Archivo → Compartir → Publicar en la web → pestaña "publica" → CSV).
@@ -62,14 +63,11 @@ contacto:
   email_pagos: camtrg.pagos@gmail.com
   telefono: "+56 9 98212993"
   telefono_link: "+56998212993"
+  whatsapp: "56998212993"        # solo dígitos, con código de país y sin "+"; vacío = sin ícono
 
-banco:
-  banco: Banco Itaú
-  tipo: Cuenta Vista
-  numero: ""
-  titular: Agrupación Telescoperos Ricardo González (TRG)
-  rut: 5.460.900-0
-  email: camtrg.pagos@gmail.com
+# Pago. NO poner aquí los datos bancarios: este repositorio es público.
+# Se envían por correo solo a las personas inscritas.
+pago:
   glosa: Pago arancel CAM TRG 2027, nombre(s) de los participantes y alternativa elegida
 
 # Aranceles (CLP). cabana: true = requiere reservar cabaña antes por correo/teléfono.
@@ -90,7 +88,7 @@ aranceles:
     cabana: false
     incluye:
       - Llegada el sábado 10 de abril
-      - Alimentación desde el desayuno del sábado hasta el almuerzo del domingo 11 (5 comidas)
+      - Alimentación desde el almuerzo del sábado hasta el almuerzo del domingo 11 (4 comidas)
       - Todos los demás beneficios de la Alternativa I
   - nombre: Alternativa III
     modalidad: Llegada el viernes sin alojamiento
@@ -104,5 +102,5 @@ aranceles:
     valor: 47000
     cabana: false
     incluye:
-      - Alimentación desde el desayuno del sábado 10 hasta el almuerzo del domingo 11 (5 comidas)
+      - Alimentación desde el almuerzo del sábado 10 hasta el almuerzo del domingo 11 (4 comidas)
       - Participación en todas las actividades del campamento

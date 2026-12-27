@@ -6,7 +6,7 @@
     </div>
     <div>
       <p><a href="mailto:{{ $ed.contacto.email_general }}">{{ $ed.contacto.email_general }}</a><br>
-      <a href="tel:{{ $ed.contacto.telefono_link }}">{{ $ed.contacto.telefono }}</a></p>
+      <a href="tel:{{ $ed.contacto.telefono_link }}">{{ $ed.contacto.telefono }}</a> {{ partial "whatsapp.html" . }}</p>
     </div>
     <div class="footer-logos">
       {{- range $ed.organizadores }}

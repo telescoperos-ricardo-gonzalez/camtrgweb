@@ -24,7 +24,7 @@
   <meta name="description" content="{{ .Description | default site.Params.description }}">
   <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
   {{- with resources.Get site.Params.ogImage }}
-  {{- $og := .Fill "1200x630 Center q80" }}
+  {{- $og := .Fill (printf "1200x630 %s q80" (site.Params.ogImageCrop | default "Center")) }}
   <meta property="og:image" content="{{ $og.Permalink }}">
   {{- end }}
   <meta property="og:title" content="{{ if .IsHome }}{{ $ed.nombre }}{{ else }}{{ .Title }}{{ end }}">

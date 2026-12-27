@@ -15,7 +15,7 @@ hugo --gc --minify # production build into ./public
 
 Almost everything for a new edition lives in `data/`:
 
-1. **`data/edicion.yaml`**: edition number, year, dates, venue, fees, deadlines, contacts, bank details, form links.
+1. **`data/edicion.yaml`**: edition number, year, dates, venue, fees, deadlines, contacts, form links. Never put bank details here: the repo is public, and they are emailed to registrants only.
    - Set `inscripciones.abiertas: true` to switch on the "Inscríbete" buttons site-wide, and back to `false` to close.
    - Same for `charlas.abiertas` (talk/workshop proposals).
    - Set `inscritos_csv` to the published-CSV URL of the public tab of the registration sheet (see below).
@@ -32,10 +32,10 @@ There are two themes, **Noche** (dark night sky) and **Clásico** (the old Wix s
 
 ```toml
 tema = "noche"        # or "clasico"
-selectorTema = true   # floating switcher for presenting; set false once chosen
+selectorTema = false  # true = floating switcher and ?tema= preview links
 ```
 
-Preview links: `https://…/?tema=clasico`, `https://…/?tema=noche`. Details are in [docs/04-visual-identity.md](docs/04-visual-identity.md).
+The switcher is off, so visitors always get Noche. To test themes locally without changing the file, run `HUGO_PARAMS_SELECTORTEMA=true hugo server` (PowerShell: `$env:HUGO_PARAMS_SELECTORTEMA="true"; hugo server`) and use the switcher or `?tema=clasico`. Details are in [docs/04-visual-identity.md](docs/04-visual-identity.md).
 
 ## Registrant list (Google Sheets)
 

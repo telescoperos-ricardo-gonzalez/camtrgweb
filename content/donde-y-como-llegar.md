@@ -1,7 +1,6 @@
 ---
 title: Dónde y cómo llegar
 description: Cómo llegar al Observatorio Pocuro, ubicado en Calle Larga, Región de Valparaíso, en transporte público o vehículo particular.
-image: images/foto-de-prueba.jpg
 ---
 
 El **Observatorio Pocuro** está ubicado en Avenida Pedro Aguirre Cerda s/n (también registrada como E-883 101), en el sector Pocuro de la comuna de Calle Larga, provincia de Los Andes, Región de Valparaíso, Chile. El Observatorio funciona en las dependencias del Centro Cultural y Museo Presidente Pedro Aguirre Cerda.

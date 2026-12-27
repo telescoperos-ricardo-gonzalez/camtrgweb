@@ -1,2 +1,6 @@
 {{- $l := hugo.Data.edicion.lugar -}}
+{{- with $l.mapa_imagen }}{{ with resources.Get . }}
+{{- $m := .Resize (printf "%dx webp q90" (cond (lt .Width 1600) .Width 1600)) }}
+<a class="mapa-img" href="{{ $l.mapa }}" target="_blank" rel="noopener"><img src="{{ $m.RelPermalink }}" width="{{ $m.Width }}" height="{{ $m.Height }}" alt="Mapa de la ubicación de {{ $l.nombre }}"></a>
+{{- end }}{{ end }}
 <p class="mapa-link"><a class="btn btn-ghost" href="{{ $l.mapa }}" target="_blank" rel="noopener">Ver ubicación en Google Maps</a> <span>{{ $l.direccion }}</span></p>

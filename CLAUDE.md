@@ -15,7 +15,7 @@ New website for **CAM TRG**, the annual "Campamento Científico Astronómico" ru
   - `02-options.md`: recovery/rebuild options and recommended plan
   - `03-architecture.md`: chosen architecture (GitHub Pages), content model, domain cutover
   - `04-visual-identity.md`: old Wix styling vs. new; the two themes (Noche / Clásico) and how to switch
-- Theming: `assets/css/main.css` is the Noche theme and the base styles. `assets/css/tema-clasico.css` overrides them under `html[data-tema="clasico"]`. When changing shared styles, check both themes (`?tema=clasico`).
+- Theming: `assets/css/main.css` is the Noche theme and the base styles. `assets/css/tema-clasico.css` overrides them under `html[data-tema="clasico"]`. When changing shared styles, check both themes: the switcher is off by default, so run with `HUGO_PARAMS_SELECTORTEMA=true` to use `?tema=clasico`.
 - `data/`, `content/`, `layouts/`, `assets/`, `static/`: the Hugo site
 - `recovered/`: content scraped from the live site on 2026-11-22 (source material, not served)
   - `pages-text/*.md`: visible text per page

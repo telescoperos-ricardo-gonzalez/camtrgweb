@@ -3,7 +3,7 @@
   <div class="contacto-card">
     <h3>Consultas generales, alojamiento y alimentación</h3>
     <p><a href="mailto:{{ $c.email_general }}">{{ $c.email_general }}</a></p>
-    <p><a href="tel:{{ $c.telefono_link }}">{{ $c.telefono }}</a></p>
+    <p><a href="tel:{{ $c.telefono_link }}">{{ $c.telefono }}</a> {{ partial "whatsapp.html" . }}</p>
   </div>
   <div class="contacto-card">
     <h3>Pagos e inscripciones</h3>

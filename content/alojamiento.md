@@ -1,7 +1,7 @@
 ---
 title: Alojamiento
 description: Camping en el recinto y opciones para alojar en las cercanías.
-image: images/alojamiento.jpg
+image: images/alojaniento en Pocuro.png
 ---
 
 Para alojarse en el campamento sólo existe la modalidad de camping:
@@ -12,6 +12,6 @@ El arancel incluye el sitio y todas sus facilidades, participación en talleres,
 
 ## Si no desea acampar
 
-Hay lugares para alojar en las cercanías del recinto, las que se ponen a disposición a continuación. En este caso, se puede elegir entre la Alternativa III y la Alternativa IV en el formulario de inscripción.(/inscripcion/#aranceles).
+Hay lugares para alojar en las cercanías del recinto. **Pronto publicaremos aquí una lista con opciones.** En este caso, se puede elegir entre la Alternativa III y la Alternativa IV en el [formulario de inscripción](/inscripcion/#aranceles).
 
 Usted debe hacer la reserva en algún lugar de su elección y le recomendamos hacerlo antes de inscribirse.

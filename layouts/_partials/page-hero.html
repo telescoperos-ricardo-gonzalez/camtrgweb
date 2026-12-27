@@ -1,6 +1,7 @@
-{{- /* Page title band, with optional background image from front matter "image" (path under assets/). */ -}}
+{{- /* Page title band, with optional background image from front matter "image" (path under assets/).
+       Optional "image_crop" picks the part to keep: Center (default), Top, Bottom, Left, Right. */ -}}
 {{- $bg := "" }}
-{{- with .Params.image }}{{ with resources.Get . }}{{ $bg = (.Fill "1600x500 Center webp q75").RelPermalink }}{{ end }}{{ end }}
+{{- with .Params.image }}{{ with resources.Get . }}{{ $bg = (.Fill (printf "1600x500 %s webp q75" ($.Params.image_crop | default "Center"))).RelPermalink }}{{ end }}{{ end }}
 <section class="page-hero{{ if $bg }} has-image{{ end }}"{{ with $bg }} style="--hero-image: url('{{ . }}')"{{ end }}>
   <div class="wrap">
     <h1>{{ .Title }}</h1>

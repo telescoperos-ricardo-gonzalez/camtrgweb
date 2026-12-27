@@ -1,7 +1,7 @@
 ---
 title: Inscripción y aranceles
-description: Cómo inscribirse en el campamento, aranceles y datos de pago.
-image: images/foto-grupal-2026.jpg
+description: Cómo inscribirse en el campamento, aranceles y forma de pago.
+image: images/Carina Nebula.jpg
 ---
 
 Bienvenidos al {{< edicion "nombre" >}}, organizado por el grupo de aficionados a la astronomía **Telescoperos TRG**.
@@ -11,7 +11,7 @@ Bienvenidos al {{< edicion "nombre" >}}, organizado por el grupo de aficionados 
 ## Cómo inscribirse
 
 1. Llena el **formulario de inscripción**, uno por cada participante. Al enviarlo, tu nombre aparecerá en la [Lista de Inscritos](/lista-de-inscritos/).
-2. Paga el **abono de {{< abono >}} por persona** para reservar tu cupo. El abono se descuenta del valor total de la alternativa elegida.
+2. Paga el **abono de {{< abono >}} por persona** para reservar tu cupo, con los datos que te enviaremos por correo. El abono se descuenta del valor total de la alternativa elegida.
 3. Paga el **saldo** a más tardar el **{{< edicion "inscripciones.fecha_limite_saldo" >}}**.
 
 Al recibir tu pago, se marcará como "Pagado" en la lista de inscritos en un plazo de 24 horas hábiles.
@@ -26,7 +26,7 @@ Al recibir tu pago, se marcará como "Pagado" en la lista de inscritos en un pla
 
 ## Datos para el pago
 
-{{< datos-banco >}}
+{{< datos-pago >}}
 
 ## Charlas y talleres
 

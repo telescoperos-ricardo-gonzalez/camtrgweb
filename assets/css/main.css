@@ -103,7 +103,7 @@ h3 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; }
 /* Title over the sky, photo subject left clear at the bottom (data: portada.texto: arriba). */
 .hero-texto-arriba { align-items: flex-start; min-height: min(88vh, 760px); }
 .hero-texto-arriba::after {
-  background: linear-gradient(180deg, rgba(10,17,40,.7) 0%, rgba(10,17,40,.25) 45%, rgba(10,17,40,0) 70%, rgba(10,17,40,0) 88%, var(--bg) 100%);
+  background: linear-gradient(180deg, rgba(10,17,40,.5) 0%, rgba(10,17,40,.15) 45%, rgba(10,17,40,0) 70%, rgba(10,17,40,0) 88%, var(--bg) 100%);
 }
 .hero-texto-arriba .hero-content { padding-top: 3rem; padding-bottom: 0; }
 .hero-content { position: relative; z-index: 1; padding-top: 6rem; padding-bottom: 3rem; width: 100%; }
@@ -133,15 +133,20 @@ h3 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; }
 /* ── Page hero ────────────────────────────────── */
 .page-hero { padding: 3rem 0 2rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; background: var(--bg-2); }
 .page-hero.has-image {
-  background: linear-gradient(180deg, rgba(10,17,40,.55), rgba(10,17,40,.92)), var(--hero-image) center / cover no-repeat;
-  padding: 5rem 0 2.5rem;
+  /* Dark only behind the text (left); the rest of the photo stays clear. */
+  background: linear-gradient(90deg, rgba(10,17,40,.72) 0%, rgba(10,17,40,.45) 40%, rgba(10,17,40,0) 75%), var(--hero-image) center / cover no-repeat;
+  padding: 9rem 0 2.5rem;
 }
+.page-hero.has-image h1, .page-hero.has-image p { color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.8), 0 2px 16px rgba(0,0,0,.7); }
 .page-hero h1 { margin: 0; font-size: clamp(1.9rem, 5vw, 2.8rem); }
 .page-hero p { margin: .4rem 0 0; color: var(--muted); max-width: 60ch; }
 
 .prose { max-width: 75ch; padding-bottom: 2rem; }
 .prose ul, .prose ol { padding-left: 1.3rem; }
 .prose li { margin: .3rem 0; }
+
+.mapa-img { display: block; margin: 1.2rem 0 .8rem; }
+.mapa-img img { width: 100%; height: auto; border-radius: var(--radius); }
 
 /* ── Notices ──────────────────────────────────── */
 .aviso {
@@ -216,6 +221,10 @@ tr.tipo-charla td:first-child, tr.tipo-taller td:first-child { box-shadow: inset
 .contacto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
 .contacto-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .3rem 1.2rem 1rem; }
 .contacto-card p { margin: .3rem 0; overflow-wrap: anywhere; }
+
+/* WhatsApp icon next to the phone number; padding gives a comfortable tap area. */
+.whatsapp { display: inline-block; vertical-align: middle; padding: 8px; margin: -8px 0; color: #25d366; line-height: 0; }
+.whatsapp:hover { color: #1ebe5b; }
 
 /* ── Footer ───────────────────────────────────── */
 .site-footer { margin-top: 3rem; border-top: 1px solid var(--border); background: var(--bg-2); font-size: .92rem; color: var(--muted); }

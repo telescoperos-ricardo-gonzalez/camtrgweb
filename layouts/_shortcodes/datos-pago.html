@@ -1,0 +1,4 @@
+{{- /* Payment instructions. Bank details are never published: they are emailed to registrants. */ -}}
+{{- $ed := hugo.Data.edicion -}}
+<p>Los datos para la transferencia se envían <strong>por correo electrónico, solo a las personas inscritas</strong>. Si ya te inscribiste y no los has recibido, escribe a <a href="mailto:{{ $ed.contacto.email_pagos }}">{{ $ed.contacto.email_pagos }}</a>.</p>
+<p>En el comentario de la transferencia indica: <em>{{ $ed.pago.glosa }}</em>.</p>

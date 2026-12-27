@@ -8,11 +8,12 @@ enableRobotsTXT = true
 [params]
   # Visual theme: "noche" (dark night-sky) or "clasico" (identity of the old Wix site).
   tema = "noche"
-  # Show the floating theme switcher (for presenting options). Set false once a theme is chosen.
-  # Preview links can force a theme with ?tema=clasico or ?tema=noche.
-  selectorTema = true
+  # Floating theme switcher and ?tema=clasico / ?tema=noche preview links. Off: visitors always get "tema".
+  # To test locally without changing this file: HUGO_PARAMS_SELECTORTEMA=true hugo server
+  selectorTema = false
   description = "Campamento Científico Astronómico organizado por la Agrupación Telescoperos Ricardo González (TRG). Charlas, talleres y observación bajo los cielos de la Región de Valparaíso."
-  ogImage = "images/foto-grupal-2026.jpg"
+  ogImage = "images/portada-pocuro.jpg"
+  ogImageCrop = "Bottom"   # part of the photo to keep: Center, Top, Bottom, Left, Right
 
 [markup.goldmark.renderer]
   unsafe = true   # allow small inline HTML in content files

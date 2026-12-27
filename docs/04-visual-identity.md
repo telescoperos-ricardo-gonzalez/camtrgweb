@@ -40,8 +40,8 @@ Both themes share the same pages, content and layout. Only the styling differs.
 | **Clásico**: the old Wix identity, cleaned up (yellow panel, turquoise menu with lime active item, purple section labels, orange Fredericka the Great titles, colored fee blocks, peach callouts, dark-turquoise footer) | `clasico` | `assets/css/tema-clasico.css` (every rule scoped to `html[data-tema="clasico"]`) |
 
 How the switch works:
-- `hugo.toml` → `params.tema` sets the default theme, and `params.selectorTema = true` shows a floating "Tema: Noche / Clásico" switcher.
-- Preview links can force a theme with `?tema=clasico` or `?tema=noche`. The visitor's last choice is remembered in `localStorage`.
+- `hugo.toml` → `params.tema` sets the default theme, and `params.selectorTema = true` shows a floating "Tema: Noche / Clásico" switcher. It is currently `false`, with Noche as the only visible theme.
+- With the switcher on, preview links can force a theme with `?tema=clasico` or `?tema=noche`. The visitor's last choice is remembered in `localStorage`.
 - Clásico loads two Google Fonts (Fredericka the Great, Jura). They're only requested when the switcher is on or `tema = "clasico"`.
 
 Once the group decides, set `tema` to the chosen key and `selectorTema = false`. Optionally delete the unused stylesheet and remove it from the `resources.Concat` list in `layouts/baseof.html`.

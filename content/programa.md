@@ -1,7 +1,8 @@
 ---
 title: Programa
 description: Programa de charlas, talleres y observación astronómica del campamento.
-image: images/taller.jpg
+image: images/CAMTRG antiguo 2.jpeg
+image_crop: Top
 aliases: [/desarrolloprograma/]
 ---
 
@@ -14,7 +15,7 @@ En el campamento tendremos **charlas, talleres y observaciones astronómicas**.
 
 ## Cómo se desarrolla el campamento
 
-- **Viernes:** se puede llegar desde la mañana, en particular quienes vienen de lejos. La alimentación incluida en el arancel empieza con el almuerzo del viernes. Las acreditaciones comienzan a las 14:00 h y se mantienen todo el día. Las cenas se sirven entre las 19:00 y 21:00 h. Si vas a llegar más tarde, avísanos para reservar tu comida. El viernes también aporta una noche más de observación astronómica y astrofotografía: varios entusiastas se quedan observando hasta la madrugada.
+- **Viernes:** se puede llegar desde la mañana, en particular quienes vienen de lejos. La alimentación incluida en el arancel empieza con la cena del viernes; para quienes llegan el sábado, con el almuerzo de ese día. Las acreditaciones comienzan a las 14:00 h y se mantienen todo el día. Las cenas se sirven entre las 19:00 y 21:00 h. Si vas a llegar más tarde, avísanos para reservar tu comida. El viernes también aporta una noche más de observación astronómica y astrofotografía: varios entusiastas se quedan observando hasta la madrugada.
 - **Sábado:** en la mañana continúan las acreditaciones y las charlas y talleres.
 - **Domingo:** continúan las actividades y, después del almuerzo, nos despedimos con lágrimas y con deseos de regresar el próximo año.
 

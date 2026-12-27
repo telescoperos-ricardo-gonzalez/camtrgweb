@@ -34,7 +34,7 @@ layouts/
   baseof.html, home.html, page.html, 404.html
   galeria/section.html, galeria/page.html
   _partials/          # header, footer, page-hero, clp (peso formatting), boton-inscripcion
-  _shortcodes/        # aranceles, datos-banco, programa, menu-alimentacion, apoyos,
+  _shortcodes/        # aranceles, datos-pago, programa, menu-alimentacion, apoyos,
                       # organizadores, inscritos, estado-inscripcion, postula-charla, ...
 assets/css/main.css, assets/images/
 ```
