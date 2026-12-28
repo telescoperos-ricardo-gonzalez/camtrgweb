@@ -26,7 +26,7 @@ Astro Errantes Astronomía Educativa Ltda
 astroerrantesrancagua@gmail.com
 En Comentarios indicar que corresponde al Pago arancel Cam TRG 2026 , el o los nombres de las personas que se pagan, y las Alternativas elegidas para cada uno.
 Inscríbete aquí
-Alternativa I*
+Alternativa 1*
 Camping
 Se llega el viernes 20 de Marzo y te da derecho a:
 Alimentación desde el almuerzo del viernes hasta el domingo 22 de Marzo al almuerzo (incluye 7 comidas)
@@ -35,19 +35,19 @@ Uso de instalaciones del Camping: Baños, duchas, electricidad
 Participación en las diversas actividades del Campamento
 Valor
 $65.000 valor general
-Alternativa II*
+Alternativa 2*
 Camping
 Se llega el día sábado 21 de Marzo, incluyendo la alimentación desde el desayuno y todos los demás beneficios de la ALTERNATIVA 1
 Valor
 $46.000 valor general
 (**) IMPORTANTE
 Previo a  elegir Arancel con cabaña debes comunicarte al mail nelsonveas22@gmail.com o al teléfono celular +56995444565 para confirmar la disponibilidad y dejar reservada tu cabaña  La inscripción en el Formulario NO te reserva cabaña automáticamente
-Alternativa III**
+Alternativa 3**
 Cabaña desde el viernes
 Para esta modalidad, se paga el valor de las cabañas aparte y sólo pagas Alimentación desde el almuerzo del viernes 20 hasta el domingo 22 de Marzo al almuerzo (incluye 7 comidas) y Participación en las diversas actividades del Campamento
 Valor
 $45.000 valor general
-Alternativa IV**
+Alternativa 4**
 Cabaña desde el sábado
 Para esta modalidad, se paga el valor de las cabañas aparte y sólo cancelas:
 - Alimentación desde desayuno del sábado 21 hasta el almuerzo del domingo 22 de Marzo.
