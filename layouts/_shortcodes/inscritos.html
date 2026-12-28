@@ -25,7 +25,7 @@
       else if (c !== "\r") { field += c; }
     }
     if (field || row.length) { row.push(field); rows.push(row); }
-    return rows.filter(function (r) { return r.some(function (x) { return x.trim(); }); });
+    return rows.filter(function (r) { return r.some(function (x) { x = x.trim(); return x && x !== "#N/A"; }); }); /* #N/A = FILTER with no registrants */
   }
   function el(tag, text) { var e = document.createElement(tag); if (text != null) e.textContent = text; return e; }
   fetch(box.dataset.csv, { cache: "no-store" })

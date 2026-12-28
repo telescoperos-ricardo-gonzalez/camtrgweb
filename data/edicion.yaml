@@ -56,7 +56,7 @@ charlas:
 # (Archivo → Compartir → Publicar en la web → pestaña "publica" → CSV).
 # Debe contener SOLO columnas públicas (ej: Nombre, Alternativa, Abono, Saldo).
 # Vacío = la página muestra un aviso en vez de la tabla.
-inscritos_csv: ""
+inscritos_csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSKUiFc2Yuh7BROMVY8z6Jg3OQ2fUEno9I0Z2lduqRXazSn-_K2FrunjvW_xl4qSeuTwssYp_Y9q12F/pub?gid=804023319&single=true&output=csv"
 
 contacto:
   email_general: camtrg@gmail.com
