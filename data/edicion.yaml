@@ -72,7 +72,7 @@ pago:
 
 # Aranceles (CLP). cabana: true = requiere reservar cabaña antes por correo/teléfono.
 aranceles:
-  - nombre: Alternativa I
+  - nombre: Alternativa 1
     modalidad: Camping desde el viernes
     valor: 75000
     cabana: false
@@ -82,7 +82,7 @@ aranceles:
       - Alojamiento y estacionamiento en camping de viernes a domingo
       - Uso de baños, duchas y electricidad del camping
       - Participación en todas las actividades del campamento
-  - nombre: Alternativa II
+  - nombre: Alternativa 2
     modalidad: Camping desde el sábado
     valor: 55000
     cabana: false
@@ -90,14 +90,14 @@ aranceles:
       - Llegada el sábado 10 de abril
       - Alimentación desde el almuerzo del sábado hasta el almuerzo del domingo 11 (4 comidas)
       - Todos los demás beneficios de la Alternativa I
-  - nombre: Alternativa III
+  - nombre: Alternativa 3
     modalidad: Llegada el viernes sin alojamiento
     valor: 59000
     cabana: false
     incluye:
       - Alimentación desde la cena del viernes 9 hasta el almuerzo del domingo 11 (6 comidas)
       - Participación en todas las actividades del campamento
-  - nombre: Alternativa IV
+  - nombre: Alternativa 4
     modalidad: Llegada el sábado sin alojamiento
     valor: 47000
     cabana: false
