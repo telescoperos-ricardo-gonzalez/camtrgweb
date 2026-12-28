@@ -222,9 +222,11 @@ tr.tipo-charla td:first-child, tr.tipo-taller td:first-child { box-shadow: inset
 .contacto-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .3rem 1.2rem 1rem; }
 .contacto-card p { margin: .3rem 0; overflow-wrap: anywhere; }
 
-/* WhatsApp icon next to the phone number; padding gives a comfortable tap area. */
-.whatsapp { display: inline-block; vertical-align: middle; padding: 8px; margin: -8px 0; color: #25d366; line-height: 0; }
+/* WhatsApp icon before the phone number; padding gives a comfortable tap area, the negative margin keeps it flush left. */
+.whatsapp { display: inline-block; vertical-align: middle; padding: 8px; margin: -8px 0 -8px -8px; color: #25d366; line-height: 0; }
 .whatsapp:hover { color: #1ebe5b; }
+/* Envelope icon before an email address; same tap area, takes the link color. */
+.email-icono { display: inline-block; vertical-align: middle; padding: 8px; margin: -8px 0 -8px -8px; line-height: 0; }
 
 /* ── Footer ───────────────────────────────────── */
 .site-footer { margin-top: 3rem; border-top: 1px solid var(--border); background: var(--bg-2); font-size: .92rem; color: var(--muted); }

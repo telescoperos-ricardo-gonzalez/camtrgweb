@@ -2,11 +2,11 @@
 <div class="contacto-grid">
   <div class="contacto-card">
     <h3>Consultas generales, alojamiento y alimentación</h3>
-    <p><a href="mailto:{{ $c.email_general }}">{{ $c.email_general }}</a></p>
-    <p><a href="tel:{{ $c.telefono_link }}">{{ $c.telefono }}</a> {{ partial "whatsapp.html" . }}</p>
+    <p>{{ partial "email-icono.html" $c.email_general }} <a href="mailto:{{ $c.email_general }}">{{ $c.email_general }}</a></p>
+    <p>{{ partial "whatsapp.html" . }} <a href="tel:{{ $c.telefono_link }}">{{ $c.telefono }}</a></p>
   </div>
   <div class="contacto-card">
     <h3>Pagos e inscripciones</h3>
-    <p><a href="mailto:{{ $c.email_pagos }}">{{ $c.email_pagos }}</a></p>
+    <p>{{ partial "email-icono.html" $c.email_pagos }} <a href="mailto:{{ $c.email_pagos }}">{{ $c.email_pagos }}</a></p>
   </div>
 </div>
