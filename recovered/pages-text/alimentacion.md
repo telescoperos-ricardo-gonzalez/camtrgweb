@@ -42,9 +42,9 @@ Fondo
 Postre
 Bebida
 Pan
-Si alguien es vegetariano, vegano, resistente a la lactosa,  celíaco, diabético u otro, se solicita informarlo al mail camtrg@gmail.com a más tardar con una semana de anticipación.
+Si alguien es vegetariano, vegano, resistente a la lactosa,  celíaco, diabético u otro, se solicita informarlo al mail camtrg.contacto@gmail.com a más tardar con una semana de anticipación.
 Inscripciones cerradas
 ALIMENTACIÓN
--- links: ['https://forms.gle', 'mailto:camtrg@gmail.com']
+-- links: ['https://forms.gle', 'mailto:camtrg.contacto@gmail.com']
 -- media ids: 3 | files: []
 ```
