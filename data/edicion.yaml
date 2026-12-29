@@ -59,7 +59,7 @@ charlas:
 inscritos_csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSKUiFc2Yuh7BROMVY8z6Jg3OQ2fUEno9I0Z2lduqRXazSn-_K2FrunjvW_xl4qSeuTwssYp_Y9q12F/pub?gid=804023319&single=true&output=csv"
 
 contacto:
-  email_general: camtrg@gmail.com
+  email_general: camtrg.contacto@gmail.com
   email_pagos: camtrg.pagos@gmail.com
   telefono: "+56 9 98212993"
   telefono_link: "+56998212993"
