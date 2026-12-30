@@ -13,6 +13,9 @@ En el campamento tendremos **charlas, talleres y observaciones astronómicas**.
 
 {{< postula-charla >}}
 
+- Un Comité Evaluador revisará todas las postulaciones y preparará el programa del CAMTRG 2027.
+- Este Comité Evaluador podrá tomar contacto directamente con el postulante, en caso de requerir mayores antecedentes para evaluar la actividad.
+
 ## Cómo se desarrolla el campamento
 
 - **Viernes:** se puede llegar desde la mañana, en particular quienes vienen de lejos. La alimentación incluida en el arancel empieza con la cena del viernes; para quienes llegan el sábado, con el almuerzo de ese día. Las acreditaciones comienzan a las 14:00 h y se mantienen todo el día. Las cenas se sirven entre las 19:00 y 21:00 h. Si vas a llegar más tarde, avísanos para reservar tu comida. El viernes también aporta una noche más de observación astronómica y astrofotografía: varios entusiastas se quedan observando hasta la madrugada.

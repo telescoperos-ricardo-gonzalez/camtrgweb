@@ -31,3 +31,6 @@ Al recibir tu pago, se marcará como "Pagado" en la lista de inscritos en un pla
 ## Charlas y talleres
 
 {{< postula-charla >}}
+
+- Un Comité Evaluador revisará todas las postulaciones y preparará el programa del CAMTRG 2027.
+- Este Comité Evaluador podrá tomar contacto directamente con el postulante, en caso de requerir mayores antecedentes para evaluar la actividad.
